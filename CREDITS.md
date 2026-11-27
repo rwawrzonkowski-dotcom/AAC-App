@@ -2,7 +2,7 @@
 
 © 2026 Richard Wawrzonkowski. All rights reserved. See LICENSE.
 
-Pictures, fonts and software from others are used under their own licenses, listed below. The model critters and the app icon were drawn for V.O.I.C.E. and are shared under CC BY-SA 4.0.
+Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the Chicago critters are © Richard Wawrzonkowski, all rights reserved.
 
 ## Vocabulary
 
@@ -14,7 +14,7 @@ Every button shows an open symbol. No ARASAAC, PCS, SymbolStix, LAMP or Apple em
 
 - **Mulberry Symbols** - © 2018-2026 Steve Lee. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source: https://mulberrysymbols.org. Files in `images/symbols/` are unmodified copies, renamed to the word they show.
 - **OpenMoji** - All emojis designed by OpenMoji, the open-source emoji and icon project. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source: https://openmoji.org. Color SVGs from the `openmoji` npm package, unmodified, renamed to the word they show.
-- **Pictures drawn for V.O.I.C.E.** - © 2026 Richard Wawrzonkowski. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A few button pictures, the app icon, and the seven Chicago critters with their costumes and L line colors. Listed as "This project" in the tables below; the app icon is `tools/icon/voice-icon.svg`; the critters are in `images/critters/`.
+- **Pictures drawn for V.O.I.C.E.** - © 2026 Richard Wawrzonkowski. All rights reserved. This covers the V.O.I.C.E. logo and app icon, the seven Chicago critters (Dibs, Chance, Ivy, Hiram, Monty, Sue and the L) with their costumes and L line colors, and the few button pictures drawn for the app. They are not covered by CC BY-SA. Copies released before November 27, 2026 were shared under CC BY-SA 4.0, and that license still applies to those copies. Listed as "This project" in the tables below; the app icon masters are `tools/icon/voice-icon.svg` (logo pack, Nov 27, 2026); the critters are in `images/critters/`.
 
 ## Fonts
 
@@ -39,7 +39,7 @@ Objects in a photo are found on this device; nothing is sent anywhere.
 
 The symbols for objects and food are temporary stand-ins until an adult adds real photos of the child's own things (Edit board > photo).
 
-**License summary (CC BY-SA 4.0).** You may copy, share and adapt these
+**License summary for the Mulberry Symbols and OpenMoji pictures (CC BY-SA 4.0).** You may copy, share and adapt those
 pictures, including commercially, if you (1) give credit to the creators, as
 in this file, (2) say if you changed them, and (3) share anything you make from
 them under the same CC BY-SA 4.0 license. Full text:
@@ -1401,154 +1401,154 @@ https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 | Word | File | Original name | License |
 |---|---|---|---|
-| a little | `images/symbols/a-little.svg` | drawn for this project (a little) | CC BY-SA 4.0 |
-| a lot | `images/symbols/a-lot.svg` | drawn for this project (a lot) | CC BY-SA 4.0 |
-| animal cracker | `images/symbols/animal-crackers.svg` | drawn for this project (animal crackers) | CC BY-SA 4.0 |
-| ankylosaurus | `images/symbols/ankylosaurus.svg` | drawn for this project (ankylosaurus) | CC BY-SA 4.0 |
-| applesauce pouch | `images/symbols/applesauce-pouch.svg` | drawn for this project (applesauce pouch) | CC BY-SA 4.0 |
-| April | `images/symbols/april.svg` | drawn for this project (April) | CC BY-SA 4.0 |
-| art teacher | `images/symbols/art-teacher.svg` | drawn for this project (art teacher) | CC BY-SA 4.0 |
-| August | `images/symbols/august.svg` | drawn for this project (August) | CC BY-SA 4.0 |
-| babysitter | `images/symbols/babysitter.svg` | drawn for this project (babysitter) | CC BY-SA 4.0 |
-| BBQ sauce | `images/symbols/bbq-sauce.svg` | drawn for this project (BBQ sauce) | CC BY-SA 4.0 |
-| belly button | `images/symbols/belly-button.svg` | drawn for this project (belly button) | CC BY-SA 4.0 |
-| Big numbers | `images/symbols/nu-big.svg` | drawn for this project (Big numbers) | CC BY-SA 4.0 |
-| bitter | `images/symbols/bitter.svg` | drawn for this project (bitter) | CC BY-SA 4.0 |
-| brownie | `images/symbols/brownie.svg` | drawn for this project (brownie) | CC BY-SA 4.0 |
-| bubbly | `images/symbols/bubbly.svg` | drawn for this project (bubbly) | CC BY-SA 4.0 |
-| cashier | `images/symbols/cashier.svg` | drawn for this project (cashier) | CC BY-SA 4.0 |
-| cave | `images/symbols/cave.svg` | drawn for this project (cave) | CC BY-SA 4.0 |
-| change | `images/symbols/change.svg` | drawn for this project (change) | CC BY-SA 4.0 |
-| cheese cracker | `images/symbols/cheese-crackers.svg` | drawn for this project (cheese crackers) | CC BY-SA 4.0 |
-| chocolate pudding | `images/symbols/chocolate-pudding.svg` | drawn for this project (chocolate pudding) | CC BY-SA 4.0 |
-| closed | `images/symbols/closed.svg` | drawn for this project (closed) | CC BY-SA 4.0 |
-| cold outside | `images/symbols/cold-outside.svg` | drawn for this project (cold outside) | CC BY-SA 4.0 |
-| come home | `images/symbols/come-home.svg` | drawn for this project (come home) | CC BY-SA 4.0 |
-| cone | `images/symbols/cone.svg` | drawn for this project (cone) | CC BY-SA 4.0 |
-| corn dog | `images/symbols/corn-dog.svg` | drawn for this project (corn dog) | CC BY-SA 4.0 |
-| cream cheese | `images/symbols/cream-cheese.svg` | drawn for this project (cream cheese) | CC BY-SA 4.0 |
-| cream soda | `images/symbols/cream-soda.svg` | drawn for this project (cream soda) | CC BY-SA 4.0 |
-| crossing guard | `images/symbols/crossing-guard.svg` | drawn for this project (crossing guard) | CC BY-SA 4.0 |
-| cube | `images/symbols/cube.svg` | drawn for this project (cube) | CC BY-SA 4.0 |
-| December | `images/symbols/december.svg` | drawn for this project (December) | CC BY-SA 4.0 |
-| digger | `images/symbols/digger.svg` | drawn for this project (digger) | CC BY-SA 4.0 |
-| dime | `images/symbols/dime.svg` | drawn for this project (dime) | CC BY-SA 4.0 |
-| dino egg | `images/symbols/dino-egg.svg` | drawn for this project (dino egg) | CC BY-SA 4.0 |
-| dried fruit | `images/symbols/dried-fruit.svg` | drawn for this project (dried fruit) | CC BY-SA 4.0 |
-| drive-thru | `images/symbols/drive-thru.svg` | drawn for this project (drive-thru) | CC BY-SA 4.0 |
-| early | `images/symbols/early.svg` | drawn for this project (early) | CC BY-SA 4.0 |
-| eraser | `images/symbols/eraser.svg` | drawn for this project (eraser) | CC BY-SA 4.0 |
-| fan | `images/symbols/fan.svg` | drawn for this project (fan) | CC BY-SA 4.0 |
-| February | `images/symbols/february.svg` | drawn for this project (February) | CC BY-SA 4.0 |
-| field | `images/symbols/field.svg` | drawn for this project (field) | CC BY-SA 4.0 |
-| flavored water | `images/symbols/flavored-water.svg` | drawn for this project (flavored water) | CC BY-SA 4.0 |
-| float | `images/symbols/float.svg` | drawn for this project (float) | CC BY-SA 4.0 |
-| foggy | `images/symbols/foggy.svg` | drawn for this project (foggy) | CC BY-SA 4.0 |
-| fossil | `images/symbols/fossil.svg` | drawn for this project (fossil) | CC BY-SA 4.0 |
-| Friday | `images/symbols/friday.svg` | drawn for this project (Friday) | CC BY-SA 4.0 |
-| fruit cup | `images/symbols/fruit-cup.svg` | drawn for this project (fruit cup) | CC BY-SA 4.0 |
-| fruit punch | `images/symbols/fruit-punch.svg` | drawn for this project (fruit punch) | CC BY-SA 4.0 |
-| fruit salad | `images/symbols/fruit-salad.svg` | drawn for this project (fruit salad) | CC BY-SA 4.0 |
-| ginger ale | `images/symbols/ginger-ale.svg` | drawn for this project (ginger ale) | CC BY-SA 4.0 |
-| godparent | `images/symbols/godparent.svg` | drawn for this project (godparent) | CC BY-SA 4.0 |
-| gummy | `images/symbols/gummies.svg` | drawn for this project (gummies) | CC BY-SA 4.0 |
-| hair tie | `images/symbols/hair-tie.svg` | drawn for this project (hair tie) | CC BY-SA 4.0 |
-| hallway | `images/symbols/hallway.svg` | drawn for this project (hallway) | CC BY-SA 4.0 |
-| hide | `images/symbols/hide.svg` | drawn for this project (hide) | CC BY-SA 4.0 |
-| hot outside | `images/symbols/hot-outside.svg` | drawn for this project (hot outside) | CC BY-SA 4.0 |
-| huge | `images/symbols/huge.svg` | drawn for this project (huge) | CC BY-SA 4.0 |
-| In the house | `images/symbols/pl-home.svg` | drawn for this project (In the house) | CC BY-SA 4.0 |
-| January | `images/symbols/january.svg` | drawn for this project (January) | CC BY-SA 4.0 |
-| juice pouch | `images/symbols/juice-pouch.svg` | drawn for this project (juice pouch) | CC BY-SA 4.0 |
-| juicy | `images/symbols/juicy.svg` | drawn for this project (juicy) | CC BY-SA 4.0 |
-| July | `images/symbols/july.svg` | drawn for this project (July) | CC BY-SA 4.0 |
-| June | `images/symbols/june.svg` | drawn for this project (June) | CC BY-SA 4.0 |
-| knight | `images/symbols/knight.svg` | drawn for this project (knight) | CC BY-SA 4.0 |
-| lake | `images/symbols/lake.svg` | drawn for this project (lake) | CC BY-SA 4.0 |
-| late | `images/symbols/late.svg` | drawn for this project (late) | CC BY-SA 4.0 |
-| less | `images/symbols/less.svg` | drawn for this project (less) | CC BY-SA 4.0 |
-| less than | `images/symbols/less-than.svg` | drawn for this project (less than) | CC BY-SA 4.0 |
-| librarian | `images/symbols/librarian.svg` | drawn for this project (librarian) | CC BY-SA 4.0 |
-| lifeguard | `images/symbols/lifeguard.svg` | drawn for this project (lifeguard) | CC BY-SA 4.0 |
-| March | `images/symbols/march.svg` | drawn for this project (March) | CC BY-SA 4.0 |
-| march | `images/symbols/march-verb.svg` | drawn for this project (march) | CC BY-SA 4.0 |
-| Mars | `images/symbols/mars.svg` | drawn for this project (Mars) | CC BY-SA 4.0 |
-| May | `images/symbols/may-month.svg` | drawn for this project (May) | CC BY-SA 4.0 |
-| meatloaf | `images/symbols/meatloaf.svg` | drawn for this project (meatloaf) | CC BY-SA 4.0 |
-| million | `images/symbols/million.svg` | drawn for this project (million) | CC BY-SA 4.0 |
-| Monday | `images/symbols/monday.svg` | drawn for this project (Monday) | CC BY-SA 4.0 |
-| more than | `images/symbols/more-than.svg` | drawn for this project (more than) | CC BY-SA 4.0 |
-| music teacher | `images/symbols/music-teacher.svg` | drawn for this project (music teacher) | CC BY-SA 4.0 |
-| mustard | `images/symbols/mustard.svg` | drawn for this project (mustard) | CC BY-SA 4.0 |
-| name | `images/symbols/about-name.svg` | drawn for this project (name tag) | CC BY-SA 4.0 |
-| nap time | `images/symbols/nap-time.svg` | drawn for this project (nap time) | CC BY-SA 4.0 |
-| napkin | `images/symbols/napkin.svg` | drawn for this project (napkin) | CC BY-SA 4.0 |
-| nephew | `images/symbols/nephew.svg` | drawn for this project (nephew) | CC BY-SA 4.0 |
-| nickel | `images/symbols/nickel.svg` | drawn for this project (nickel) | CC BY-SA 4.0 |
-| niece | `images/symbols/niece.svg` | drawn for this project (niece) | CC BY-SA 4.0 |
-| nightlight | `images/symbols/nightlight.svg` | drawn for this project (nightlight) | CC BY-SA 4.0 |
-| none | `images/symbols/none.svg` | drawn for this project (none) | CC BY-SA 4.0 |
-| November | `images/symbols/november.svg` | drawn for this project (November) | CC BY-SA 4.0 |
-| October | `images/symbols/october.svg` | drawn for this project (October) | CC BY-SA 4.0 |
-| Opposites | `images/symbols/ds-opposites.svg` | drawn for this project (Opposites) | CC BY-SA 4.0 |
-| OT | `images/symbols/ot.svg` | drawn for this project (OT) | CC BY-SA 4.0 |
-| penny | `images/symbols/penny.svg` | drawn for this project (penny) | CC BY-SA 4.0 |
-| pillow | `images/symbols/pillow.svg` | drawn for this project (pillow) | CC BY-SA 4.0 |
-| pirate | `images/symbols/pirate.svg` | drawn for this project (pirate) | CC BY-SA 4.0 |
-| porch | `images/symbols/porch.svg` | drawn for this project (porch) | CC BY-SA 4.0 |
-| prickly | `images/symbols/prickly.svg` | drawn for this project (prickly) | CC BY-SA 4.0 |
-| pterodactyl | `images/symbols/pterodactyl.svg` | drawn for this project (pterodactyl) | CC BY-SA 4.0 |
-| punch | `images/symbols/punch.svg` | drawn for this project (punch) | CC BY-SA 4.0 |
-| quarter | `images/symbols/quarter.svg` | drawn for this project (quarter) | CC BY-SA 4.0 |
-| quiet space | `images/symbols/quiet-space.svg` | drawn for this project (quiet space) | CC BY-SA 4.0 |
-| raise hand | `images/symbols/raise-hand.svg` | drawn for this project (raise hand) | CC BY-SA 4.0 |
-| raptor | `images/symbols/raptor.svg` | drawn for this project (raptor) | CC BY-SA 4.0 |
-| raspberry | `images/symbols/raspberries.svg` | drawn for this project (raspberries) | CC BY-SA 4.0 |
-| river | `images/symbols/river.svg` | drawn for this project (river) | CC BY-SA 4.0 |
-| root beer | `images/symbols/root-beer.svg` | drawn for this project (root beer) | CC BY-SA 4.0 |
-| rough | `images/symbols/rough.svg` | drawn for this project (rough) | CC BY-SA 4.0 |
-| Saturday | `images/symbols/saturday.svg` | drawn for this project (Saturday) | CC BY-SA 4.0 |
-| school bus | `images/symbols/school-bus.svg` | drawn for this project (school bus) | CC BY-SA 4.0 |
-| scratchy | `images/symbols/scratchy.svg` | drawn for this project (scratchy) | CC BY-SA 4.0 |
-| Seasons and holidays | `images/symbols/ti-seasons.svg` | drawn for this project (Seasons and holidays) | CC BY-SA 4.0 |
-| September | `images/symbols/september.svg` | drawn for this project (September) | CC BY-SA 4.0 |
-| shaker | `images/symbols/shaker.svg` | drawn for this project (shaker) | CC BY-SA 4.0 |
-| slime | `images/symbols/slime.svg` | drawn for this project (slime) | CC BY-SA 4.0 |
-| slimy | `images/symbols/slimy.svg` | drawn for this project (slimy) | CC BY-SA 4.0 |
-| slushie | `images/symbols/slushie.svg` | drawn for this project (slushie) | CC BY-SA 4.0 |
-| smells good | `images/symbols/smells-good.svg` | drawn for this project (smells good) | CC BY-SA 4.0 |
-| snack time | `images/symbols/snack-time.svg` | drawn for this project (snack time) | CC BY-SA 4.0 |
-| snap | `images/symbols/snap.svg` | drawn for this project (snap) | CC BY-SA 4.0 |
-| snow boot | `images/symbols/snow-boots.svg` | drawn for this project (snow boots) | CC BY-SA 4.0 |
-| sour cream | `images/symbols/sour-cream.svg` | drawn for this project (sour cream) | CC BY-SA 4.0 |
-| sparkling juice | `images/symbols/sparkling-juice.svg` | drawn for this project (sparkling juice) | CC BY-SA 4.0 |
-| sphere | `images/symbols/sphere.svg` | drawn for this project (sphere) | CC BY-SA 4.0 |
-| spinner | `images/symbols/spinner.svg` | drawn for this project (spinner) | CC BY-SA 4.0 |
-| spinosaurus | `images/symbols/spinosaurus.svg` | drawn for this project (spinosaurus) | CC BY-SA 4.0 |
-| splash | `images/symbols/splash.svg` | drawn for this project (splash) | CC BY-SA 4.0 |
-| sprinkle | `images/symbols/sprinkles.svg` | drawn for this project (sprinkles) | CC BY-SA 4.0 |
-| stamp | `images/symbols/stamps.svg` | drawn for this project (stamps) | CC BY-SA 4.0 |
-| star | `images/symbols/stars.svg` | drawn for this project (stars) | CC BY-SA 4.0 |
-| stegosaurus | `images/symbols/stegosaurus.svg` | drawn for this project (stegosaurus) | CC BY-SA 4.0 |
-| stinky | `images/symbols/stinky.svg` | drawn for this project (stinky) | CC BY-SA 4.0 |
-| stomp | `images/symbols/stomp.svg` | drawn for this project (stomp) | CC BY-SA 4.0 |
-| string cheese | `images/symbols/string-cheese.svg` | drawn for this project (string cheese) | CC BY-SA 4.0 |
-| Sunday | `images/symbols/sunday.svg` | drawn for this project (Sunday) | CC BY-SA 4.0 |
-| take away | `images/symbols/take-away.svg` | drawn for this project (take away) | CC BY-SA 4.0 |
-| tambourine | `images/symbols/tambourine.svg` | drawn for this project (tambourine) | CC BY-SA 4.0 |
-| therapy time | `images/symbols/therapy-time.svg` | drawn for this project (therapy time) | CC BY-SA 4.0 |
-| Thursday | `images/symbols/thursday.svg` | drawn for this project (Thursday) | CC BY-SA 4.0 |
-| tiny | `images/symbols/tiny.svg` | drawn for this project (tiny) | CC BY-SA 4.0 |
-| tiptoe | `images/symbols/tiptoe.svg` | drawn for this project (tiptoe) | CC BY-SA 4.0 |
-| trail | `images/symbols/trail.svg` | drawn for this project (trail) | CC BY-SA 4.0 |
-| trail mix | `images/symbols/trail-mix.svg` | drawn for this project (trail mix) | CC BY-SA 4.0 |
-| triceratops | `images/symbols/triceratops.svg` | drawn for this project (triceratops) | CC BY-SA 4.0 |
-| Tuesday | `images/symbols/tuesday.svg` | drawn for this project (Tuesday) | CC BY-SA 4.0 |
-| twin | `images/symbols/twin.svg` | drawn for this project (twin) | CC BY-SA 4.0 |
-| veggie straw | `images/symbols/veggie-straws.svg` | drawn for this project (veggie straws) | CC BY-SA 4.0 |
-| velcro | `images/symbols/velcro.svg` | drawn for this project (velcro) | CC BY-SA 4.0 |
-| vet | `images/symbols/vet.svg` | drawn for this project (vet) | CC BY-SA 4.0 |
-| water fountain | `images/symbols/water-fountain.svg` | drawn for this project (water fountain) | CC BY-SA 4.0 |
-| waterfall | `images/symbols/waterfall.svg` | drawn for this project (waterfall) | CC BY-SA 4.0 |
-| Wednesday | `images/symbols/wednesday.svg` | drawn for this project (Wednesday) | CC BY-SA 4.0 |
-| weekend | `images/symbols/weekend.svg` | drawn for this project (weekend) | CC BY-SA 4.0 |
+| a little | `images/symbols/a-little.svg` | drawn for this project (a little) | All rights reserved |
+| a lot | `images/symbols/a-lot.svg` | drawn for this project (a lot) | All rights reserved |
+| animal cracker | `images/symbols/animal-crackers.svg` | drawn for this project (animal crackers) | All rights reserved |
+| ankylosaurus | `images/symbols/ankylosaurus.svg` | drawn for this project (ankylosaurus) | All rights reserved |
+| applesauce pouch | `images/symbols/applesauce-pouch.svg` | drawn for this project (applesauce pouch) | All rights reserved |
+| April | `images/symbols/april.svg` | drawn for this project (April) | All rights reserved |
+| art teacher | `images/symbols/art-teacher.svg` | drawn for this project (art teacher) | All rights reserved |
+| August | `images/symbols/august.svg` | drawn for this project (August) | All rights reserved |
+| babysitter | `images/symbols/babysitter.svg` | drawn for this project (babysitter) | All rights reserved |
+| BBQ sauce | `images/symbols/bbq-sauce.svg` | drawn for this project (BBQ sauce) | All rights reserved |
+| belly button | `images/symbols/belly-button.svg` | drawn for this project (belly button) | All rights reserved |
+| Big numbers | `images/symbols/nu-big.svg` | drawn for this project (Big numbers) | All rights reserved |
+| bitter | `images/symbols/bitter.svg` | drawn for this project (bitter) | All rights reserved |
+| brownie | `images/symbols/brownie.svg` | drawn for this project (brownie) | All rights reserved |
+| bubbly | `images/symbols/bubbly.svg` | drawn for this project (bubbly) | All rights reserved |
+| cashier | `images/symbols/cashier.svg` | drawn for this project (cashier) | All rights reserved |
+| cave | `images/symbols/cave.svg` | drawn for this project (cave) | All rights reserved |
+| change | `images/symbols/change.svg` | drawn for this project (change) | All rights reserved |
+| cheese cracker | `images/symbols/cheese-crackers.svg` | drawn for this project (cheese crackers) | All rights reserved |
+| chocolate pudding | `images/symbols/chocolate-pudding.svg` | drawn for this project (chocolate pudding) | All rights reserved |
+| closed | `images/symbols/closed.svg` | drawn for this project (closed) | All rights reserved |
+| cold outside | `images/symbols/cold-outside.svg` | drawn for this project (cold outside) | All rights reserved |
+| come home | `images/symbols/come-home.svg` | drawn for this project (come home) | All rights reserved |
+| cone | `images/symbols/cone.svg` | drawn for this project (cone) | All rights reserved |
+| corn dog | `images/symbols/corn-dog.svg` | drawn for this project (corn dog) | All rights reserved |
+| cream cheese | `images/symbols/cream-cheese.svg` | drawn for this project (cream cheese) | All rights reserved |
+| cream soda | `images/symbols/cream-soda.svg` | drawn for this project (cream soda) | All rights reserved |
+| crossing guard | `images/symbols/crossing-guard.svg` | drawn for this project (crossing guard) | All rights reserved |
+| cube | `images/symbols/cube.svg` | drawn for this project (cube) | All rights reserved |
+| December | `images/symbols/december.svg` | drawn for this project (December) | All rights reserved |
+| digger | `images/symbols/digger.svg` | drawn for this project (digger) | All rights reserved |
+| dime | `images/symbols/dime.svg` | drawn for this project (dime) | All rights reserved |
+| dino egg | `images/symbols/dino-egg.svg` | drawn for this project (dino egg) | All rights reserved |
+| dried fruit | `images/symbols/dried-fruit.svg` | drawn for this project (dried fruit) | All rights reserved |
+| drive-thru | `images/symbols/drive-thru.svg` | drawn for this project (drive-thru) | All rights reserved |
+| early | `images/symbols/early.svg` | drawn for this project (early) | All rights reserved |
+| eraser | `images/symbols/eraser.svg` | drawn for this project (eraser) | All rights reserved |
+| fan | `images/symbols/fan.svg` | drawn for this project (fan) | All rights reserved |
+| February | `images/symbols/february.svg` | drawn for this project (February) | All rights reserved |
+| field | `images/symbols/field.svg` | drawn for this project (field) | All rights reserved |
+| flavored water | `images/symbols/flavored-water.svg` | drawn for this project (flavored water) | All rights reserved |
+| float | `images/symbols/float.svg` | drawn for this project (float) | All rights reserved |
+| foggy | `images/symbols/foggy.svg` | drawn for this project (foggy) | All rights reserved |
+| fossil | `images/symbols/fossil.svg` | drawn for this project (fossil) | All rights reserved |
+| Friday | `images/symbols/friday.svg` | drawn for this project (Friday) | All rights reserved |
+| fruit cup | `images/symbols/fruit-cup.svg` | drawn for this project (fruit cup) | All rights reserved |
+| fruit punch | `images/symbols/fruit-punch.svg` | drawn for this project (fruit punch) | All rights reserved |
+| fruit salad | `images/symbols/fruit-salad.svg` | drawn for this project (fruit salad) | All rights reserved |
+| ginger ale | `images/symbols/ginger-ale.svg` | drawn for this project (ginger ale) | All rights reserved |
+| godparent | `images/symbols/godparent.svg` | drawn for this project (godparent) | All rights reserved |
+| gummy | `images/symbols/gummies.svg` | drawn for this project (gummies) | All rights reserved |
+| hair tie | `images/symbols/hair-tie.svg` | drawn for this project (hair tie) | All rights reserved |
+| hallway | `images/symbols/hallway.svg` | drawn for this project (hallway) | All rights reserved |
+| hide | `images/symbols/hide.svg` | drawn for this project (hide) | All rights reserved |
+| hot outside | `images/symbols/hot-outside.svg` | drawn for this project (hot outside) | All rights reserved |
+| huge | `images/symbols/huge.svg` | drawn for this project (huge) | All rights reserved |
+| In the house | `images/symbols/pl-home.svg` | drawn for this project (In the house) | All rights reserved |
+| January | `images/symbols/january.svg` | drawn for this project (January) | All rights reserved |
+| juice pouch | `images/symbols/juice-pouch.svg` | drawn for this project (juice pouch) | All rights reserved |
+| juicy | `images/symbols/juicy.svg` | drawn for this project (juicy) | All rights reserved |
+| July | `images/symbols/july.svg` | drawn for this project (July) | All rights reserved |
+| June | `images/symbols/june.svg` | drawn for this project (June) | All rights reserved |
+| knight | `images/symbols/knight.svg` | drawn for this project (knight) | All rights reserved |
+| lake | `images/symbols/lake.svg` | drawn for this project (lake) | All rights reserved |
+| late | `images/symbols/late.svg` | drawn for this project (late) | All rights reserved |
+| less | `images/symbols/less.svg` | drawn for this project (less) | All rights reserved |
+| less than | `images/symbols/less-than.svg` | drawn for this project (less than) | All rights reserved |
+| librarian | `images/symbols/librarian.svg` | drawn for this project (librarian) | All rights reserved |
+| lifeguard | `images/symbols/lifeguard.svg` | drawn for this project (lifeguard) | All rights reserved |
+| March | `images/symbols/march.svg` | drawn for this project (March) | All rights reserved |
+| march | `images/symbols/march-verb.svg` | drawn for this project (march) | All rights reserved |
+| Mars | `images/symbols/mars.svg` | drawn for this project (Mars) | All rights reserved |
+| May | `images/symbols/may-month.svg` | drawn for this project (May) | All rights reserved |
+| meatloaf | `images/symbols/meatloaf.svg` | drawn for this project (meatloaf) | All rights reserved |
+| million | `images/symbols/million.svg` | drawn for this project (million) | All rights reserved |
+| Monday | `images/symbols/monday.svg` | drawn for this project (Monday) | All rights reserved |
+| more than | `images/symbols/more-than.svg` | drawn for this project (more than) | All rights reserved |
+| music teacher | `images/symbols/music-teacher.svg` | drawn for this project (music teacher) | All rights reserved |
+| mustard | `images/symbols/mustard.svg` | drawn for this project (mustard) | All rights reserved |
+| name | `images/symbols/about-name.svg` | drawn for this project (name tag) | All rights reserved |
+| nap time | `images/symbols/nap-time.svg` | drawn for this project (nap time) | All rights reserved |
+| napkin | `images/symbols/napkin.svg` | drawn for this project (napkin) | All rights reserved |
+| nephew | `images/symbols/nephew.svg` | drawn for this project (nephew) | All rights reserved |
+| nickel | `images/symbols/nickel.svg` | drawn for this project (nickel) | All rights reserved |
+| niece | `images/symbols/niece.svg` | drawn for this project (niece) | All rights reserved |
+| nightlight | `images/symbols/nightlight.svg` | drawn for this project (nightlight) | All rights reserved |
+| none | `images/symbols/none.svg` | drawn for this project (none) | All rights reserved |
+| November | `images/symbols/november.svg` | drawn for this project (November) | All rights reserved |
+| October | `images/symbols/october.svg` | drawn for this project (October) | All rights reserved |
+| Opposites | `images/symbols/ds-opposites.svg` | drawn for this project (Opposites) | All rights reserved |
+| OT | `images/symbols/ot.svg` | drawn for this project (OT) | All rights reserved |
+| penny | `images/symbols/penny.svg` | drawn for this project (penny) | All rights reserved |
+| pillow | `images/symbols/pillow.svg` | drawn for this project (pillow) | All rights reserved |
+| pirate | `images/symbols/pirate.svg` | drawn for this project (pirate) | All rights reserved |
+| porch | `images/symbols/porch.svg` | drawn for this project (porch) | All rights reserved |
+| prickly | `images/symbols/prickly.svg` | drawn for this project (prickly) | All rights reserved |
+| pterodactyl | `images/symbols/pterodactyl.svg` | drawn for this project (pterodactyl) | All rights reserved |
+| punch | `images/symbols/punch.svg` | drawn for this project (punch) | All rights reserved |
+| quarter | `images/symbols/quarter.svg` | drawn for this project (quarter) | All rights reserved |
+| quiet space | `images/symbols/quiet-space.svg` | drawn for this project (quiet space) | All rights reserved |
+| raise hand | `images/symbols/raise-hand.svg` | drawn for this project (raise hand) | All rights reserved |
+| raptor | `images/symbols/raptor.svg` | drawn for this project (raptor) | All rights reserved |
+| raspberry | `images/symbols/raspberries.svg` | drawn for this project (raspberries) | All rights reserved |
+| river | `images/symbols/river.svg` | drawn for this project (river) | All rights reserved |
+| root beer | `images/symbols/root-beer.svg` | drawn for this project (root beer) | All rights reserved |
+| rough | `images/symbols/rough.svg` | drawn for this project (rough) | All rights reserved |
+| Saturday | `images/symbols/saturday.svg` | drawn for this project (Saturday) | All rights reserved |
+| school bus | `images/symbols/school-bus.svg` | drawn for this project (school bus) | All rights reserved |
+| scratchy | `images/symbols/scratchy.svg` | drawn for this project (scratchy) | All rights reserved |
+| Seasons and holidays | `images/symbols/ti-seasons.svg` | drawn for this project (Seasons and holidays) | All rights reserved |
+| September | `images/symbols/september.svg` | drawn for this project (September) | All rights reserved |
+| shaker | `images/symbols/shaker.svg` | drawn for this project (shaker) | All rights reserved |
+| slime | `images/symbols/slime.svg` | drawn for this project (slime) | All rights reserved |
+| slimy | `images/symbols/slimy.svg` | drawn for this project (slimy) | All rights reserved |
+| slushie | `images/symbols/slushie.svg` | drawn for this project (slushie) | All rights reserved |
+| smells good | `images/symbols/smells-good.svg` | drawn for this project (smells good) | All rights reserved |
+| snack time | `images/symbols/snack-time.svg` | drawn for this project (snack time) | All rights reserved |
+| snap | `images/symbols/snap.svg` | drawn for this project (snap) | All rights reserved |
+| snow boot | `images/symbols/snow-boots.svg` | drawn for this project (snow boots) | All rights reserved |
+| sour cream | `images/symbols/sour-cream.svg` | drawn for this project (sour cream) | All rights reserved |
+| sparkling juice | `images/symbols/sparkling-juice.svg` | drawn for this project (sparkling juice) | All rights reserved |
+| sphere | `images/symbols/sphere.svg` | drawn for this project (sphere) | All rights reserved |
+| spinner | `images/symbols/spinner.svg` | drawn for this project (spinner) | All rights reserved |
+| spinosaurus | `images/symbols/spinosaurus.svg` | drawn for this project (spinosaurus) | All rights reserved |
+| splash | `images/symbols/splash.svg` | drawn for this project (splash) | All rights reserved |
+| sprinkle | `images/symbols/sprinkles.svg` | drawn for this project (sprinkles) | All rights reserved |
+| stamp | `images/symbols/stamps.svg` | drawn for this project (stamps) | All rights reserved |
+| star | `images/symbols/stars.svg` | drawn for this project (stars) | All rights reserved |
+| stegosaurus | `images/symbols/stegosaurus.svg` | drawn for this project (stegosaurus) | All rights reserved |
+| stinky | `images/symbols/stinky.svg` | drawn for this project (stinky) | All rights reserved |
+| stomp | `images/symbols/stomp.svg` | drawn for this project (stomp) | All rights reserved |
+| string cheese | `images/symbols/string-cheese.svg` | drawn for this project (string cheese) | All rights reserved |
+| Sunday | `images/symbols/sunday.svg` | drawn for this project (Sunday) | All rights reserved |
+| take away | `images/symbols/take-away.svg` | drawn for this project (take away) | All rights reserved |
+| tambourine | `images/symbols/tambourine.svg` | drawn for this project (tambourine) | All rights reserved |
+| therapy time | `images/symbols/therapy-time.svg` | drawn for this project (therapy time) | All rights reserved |
+| Thursday | `images/symbols/thursday.svg` | drawn for this project (Thursday) | All rights reserved |
+| tiny | `images/symbols/tiny.svg` | drawn for this project (tiny) | All rights reserved |
+| tiptoe | `images/symbols/tiptoe.svg` | drawn for this project (tiptoe) | All rights reserved |
+| trail | `images/symbols/trail.svg` | drawn for this project (trail) | All rights reserved |
+| trail mix | `images/symbols/trail-mix.svg` | drawn for this project (trail mix) | All rights reserved |
+| triceratops | `images/symbols/triceratops.svg` | drawn for this project (triceratops) | All rights reserved |
+| Tuesday | `images/symbols/tuesday.svg` | drawn for this project (Tuesday) | All rights reserved |
+| twin | `images/symbols/twin.svg` | drawn for this project (twin) | All rights reserved |
+| veggie straw | `images/symbols/veggie-straws.svg` | drawn for this project (veggie straws) | All rights reserved |
+| velcro | `images/symbols/velcro.svg` | drawn for this project (velcro) | All rights reserved |
+| vet | `images/symbols/vet.svg` | drawn for this project (vet) | All rights reserved |
+| water fountain | `images/symbols/water-fountain.svg` | drawn for this project (water fountain) | All rights reserved |
+| waterfall | `images/symbols/waterfall.svg` | drawn for this project (waterfall) | All rights reserved |
+| Wednesday | `images/symbols/wednesday.svg` | drawn for this project (Wednesday) | All rights reserved |
+| weekend | `images/symbols/weekend.svg` | drawn for this project (weekend) | All rights reserved |
