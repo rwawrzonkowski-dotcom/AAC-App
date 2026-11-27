@@ -22,8 +22,8 @@ The public website for **VOICE** (Variable Output for Individualized Communicati
 | Website plan (pages, audiences, look, hosting, launch checklist) | "VOICE Website Plan": https://claude.ai/artifact/7Z3uiNn1zhikg4rAroqzvB |
 | Approved visual direction (website artboard) | "VOICE style mockups" canvas: https://claude.ai/artifact/GrohBofPwBiz27ThAHrfJ5 |
 | App planning doc | "Portable AAC App — Planning Doc": https://claude.ai/artifact/3NVVeKFmhMpPofYq5kqFee |
-| Stable app (clients use this) | https://rwawrzonkowski-dotcom.github.io/AAC-App/ (V.O.I.C.E. 3.5) |
-| Beta app (testing only) | https://rwawrzonkowski-dotcom.github.io/AAC-App/beta/ (V.O.I.C.E. Beta 3.46) |
+| Stable app (clients use this) | https://rwawrzonkowski-dotcom.github.io/AAC-App/ (V.O.I.C.E. 3.6) |
+| Beta app (testing only) | https://rwawrzonkowski-dotcom.github.io/AAC-App/beta/ (V.O.I.C.E. Beta 3.49) |
 | The website (live) | https://rwawrzonkowski-dotcom.github.io/voice/ (the app's About > Website link opens it, from Beta 3.45) |
 
 ## Decisions already made
@@ -56,7 +56,7 @@ The public website for **VOICE** (Variable Output for Individualized Communicati
 
 **Branding**
 - **Name (decided Nov 17):** written **V.O.I.C.E.** (with the final period), short for Variable Output for Individualized Communication and Expression. The app's first setup screen says "Find your V.O.I.C.E.!". Screen readers should hear "voice": in HTML, wrap the name as <span role="text" aria-label="VOICE">V.O.I.C.E.</span>.
-- The VOICE icon is an indigo speech bubble with a "V" and five colored dots.
+- **Logo (Nov 27):** six top-down pigeons with lavender wing V's around a speech bubble with a curved V, in an ink ring (logo pack). The app uses it from V.O.I.C.E. 3.6; the name, logo, icon and critters are all rights reserved from Nov 27 (update the site's LICENSE and Credits page to match).
 - At public release, the App Store name will need to be something like "VOICE AAC", because the name "Voice" alone is taken.
 
 ## Site rules (match the app's values)

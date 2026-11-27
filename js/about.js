@@ -18,7 +18,7 @@ export function openCredits(C) {
   const item = (it) => h("li", { class: "credit-item" },
     h("strong", { text: it.name }), " ",
     h("span", { text: "(" + it.by.replace(/\.$/, "") + ")." }), " ",
-    h("span", { text: "License: " }), link(it.licenseUrl, it.license), ".",
+    h("span", { text: "License: " }), it.licenseUrl ? link(it.licenseUrl, it.license) : h("span", { text: it.license }), ".",
     it.note ? h("span", { text: " " + it.note }) : null,
     it.url ? h("span", {}, " ", link(it.url, "Website")) : null);
   const o = openOverlay([
