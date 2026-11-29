@@ -1,6 +1,6 @@
 // Service worker: caches every app file so the board works offline.
 // When you change any file, bump CACHE_VERSION so devices pick up the update.
-const CACHE_VERSION = "beta-aac-v68";
+const CACHE_VERSION = "beta-aac-v69";
 // Object recognition for Scenes (beta 3.0): the TensorFlow.js library and the COCO-SSD model (about 19 MB) are NOT in the install list
 // below. They are kept in this separate cache the first time they are used (or when the adult taps "Download object recognition for
 // offline use"), so a normal update never re-downloads them and the activate step below never deletes this cache.
@@ -47,7 +47,7 @@ const FILES = [
   "images/critters/acc-scarf.svg?v=ccb393a10f",
   "images/critters/acc-stick.svg?v=eb61ffbd03",
   "images/critters/chance.svg?v=b523215f4d",
-  "images/critters/dibs.svg?v=8cd6260778",
+  "images/critters/dibs.svg?v=680df0ebe6",
   "images/critters/hiram.svg?v=1501faf3e8",
   "images/critters/ivy.svg?v=152eba5ab3",
   "images/critters/monty.svg?v=4d1d0cb317",
@@ -1555,7 +1555,7 @@ const FILES = [
   "js/boarddata.js?v=0dc40b9d78",
   "js/boardmodel.js?v=a5ac8a084f",
   "js/camerabtn.js?v=65ff571ae0",
-  "js/channel.js?v=e825d034b6",
+  "js/channel.js?v=51969d5570",
   "js/critters.js?v=de320f311e",
   "js/datapanel.js?v=9d732dde59",
   "js/datawarning.js?v=35e21da07c",
