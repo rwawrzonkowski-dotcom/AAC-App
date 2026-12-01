@@ -1615,3 +1615,11 @@ html[data-motion="reduce"] .fct-fill { transition: none; }
 #sec-fct .wrap-row { flex-wrap: wrap; margin-bottom: 8px; }
 #sec-fct .fct-rules label { display: block; margin: 6px 0; font-weight: 600; }
 #sec-fct .num-in { width: 4.5em; font-size: 1em; padding: 6px 8px; border: 2px solid #94a3b8; border-radius: 8px; margin: 0 4px; }
+
+/* ---------- Send the message (Beta 3.51, js/sendmsg.js) ---------- */
+#send-btn .bb-icon { color: #2563eb; }
+#send-btn:disabled { opacity: 0.4; }
+.send-body .send-pic { display: block; max-width: 100%; max-height: 50vh; margin: 8px 0; border-radius: 12px; border: 1px solid #cbd5e1; }
+.send-body { padding: 14px 20px; }
+.send-body .send-text { font-size: 1.3em; font-weight: 700; }
+#send-btn { background: #dbeafe; }

@@ -453,7 +453,7 @@ export function openAdultMenu({ board, startAt, onLearnerChanged, onVocabChanged
     const cur = getCurrent();
     return h("section", { class: "panel", id: "sec-buttons" },
       h("p", { class: "muted", text: "Auto shows a button from stage 3, when most learners are ready for it. Nothing on the board moves when a button appears." }),
-      wordsButtonSetting(cur), littleStripSetting(cur), keyboardButtonSetting(cur), cameraButtonSetting(cur), wordDialSetting(cur));
+      wordsButtonSetting(cur), littleStripSetting(cur), keyboardButtonSetting(cur), cameraButtonSetting(cur), sendButtonSetting(cur), wordDialSetting(cur));
   }
   // "Reading and typing" (Beta 3.9).
   function readingSection() {
@@ -522,6 +522,20 @@ export function openAdultMenu({ board, startAt, onLearnerChanged, onVocabChanged
       h("p", { class: "muted", text: "The ABC button in the top bar opens a large keyboard over the board. The child types a word; Space or Done " +
         "turns it into a chip and says it. The keyboard has a 123 key for the number pad (the Numbers page has its own Number pad button). " +
         "The keyboard uses ordinary taps: Hold to select and Ignore repeated taps do not apply to it." }));
+  }
+
+  // The Send button (Beta 3.51, js/sendmsg.js): off by default; free for everyone.
+  function sendButtonSetting(cur) {
+    const btn = (value, text) => h("button", {
+      type: "button", class: "seg" + ((cur.sendButton === true) === value ? " on" : ""), id: `sendbtn-${value ? "on" : "off"}`, text,
+      onclick: async () => { cur.sendButton = value; await saveProfile(cur); onVocabChanged(); refresh(); },
+    });
+    return h("div", { class: "field touch-setting", id: "setting-send-button" },
+      h("label", { text: "Show Send button" }),
+      h("div", { class: "seg-row" }, btn(false, "Off"), btn(true, "On")),
+      h("p", { class: "muted", text: "A Send button at the end of the message bar lets " + cur.name + " send the message to someone with the iPad's share sheet (Messages, Mail, AirDrop). " +
+        "It sends the words as text and as a picture with the symbols. The learner chooses who gets it, so turn it on when they are ready to message people on their own. " +
+        "Nothing goes through V.O.I.C.E.: the iPad sends it. If the iPad is locked into V.O.I.C.E. with Guided Access, the share sheet may be blocked." }));
   }
 
   // The top-bar camera button (Beta 3.1): hold 1 second to make a quick scene from a photo. Auto shows it from stage 3, like ABC.

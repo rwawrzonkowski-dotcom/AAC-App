@@ -7,6 +7,7 @@
 
 | Version | Date | What changed | Main files |
 |---|---|---|---|
+| **Beta 3.51** | Dec 1 | **Send button** (Richard): shares the message through the iPad's share sheet as text and a picture of the words with their symbols; off by default per learner; free; recorded as how "send". Backup version 24. | js/sendmsg.js (new), js/app.js, js/adult.js, js/profiles.js, js/backup.js, js/everyday.js, js/reportdata.js, js/reportexport.js, index.html, styles.css |
 | **Beta 3.50** | Nov 29 | **Dibs's Chicago band** (Richard): his neck band is now white with two light-blue stripes and four red six-pointed stars, clipped to the original band shape. | images/critters/dibs.svg |
 | **V.O.I.C.E. 3.6** | Nov 27 | **Promoted to stable**: Beta 3.47 to 3.49 (-ly and -er/-est forms, FCT mode, new pigeon logo and license change). Upgrade from 3.5 tested. Cache aac-v26; backup version 23. | repo root, icons/, CREDITS.md |
 | **Beta 3.49** | Nov 27 | **New logo** (Richard's logo pack): pigeon-circle app icons (stable set in tools/icon/, beta set with the circle raised above the BETA band), single-pigeon browser-tab icon, cream splash. **Name, logo, icon and critters now all rights reserved** (earlier copies stay CC BY-SA): LICENSE, CREDITS.md, credits page, image-sources. | beta/icons/, tools/icon/, tools/beta-icons/, tools/make-icons.py, tools/make-credits.py, beta/index.html, beta/manifest.webmanifest, beta/data/credits.json, beta/data/image-sources.json, beta/js/about.js, LICENSE, CREDITS.md |
