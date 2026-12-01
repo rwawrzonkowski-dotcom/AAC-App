@@ -465,8 +465,9 @@ export async function exportEveryday(learnerId) {
 // "tone" (a message said in a tone from the tone wheel or the mood) and "mood" (the learner set or cleared a mood) are recorded as
 // events too (Beta 3.16), but they are not words: they are not counted in taps, words or new words.
 // "fct" (Beta 3.48) = an FCT mode event (request, wait, behavior tally); also not a word. Its details are in `fct`.
-const HOWS = ["board", "page", "forms", "dial", "keyboard", "numberpad", "scene", "photo scene", "little", "little dial", "tone", "mood", "fct"];
-export const NOT_WORDS = new Set(["tone", "mood", "fct"]);
+// "send" (Beta 3.51) = the learner sent the message with the Send button (label "message sent", spoken = the message text); not a word.
+const HOWS = ["board", "page", "forms", "dial", "keyboard", "numberpad", "scene", "photo scene", "little", "little dial", "tone", "mood", "fct", "send"];
+export const NOT_WORDS = new Set(["tone", "mood", "fct", "send"]);
 function cleanFctInfo(x) {
   const o = {};
   if (!x || typeof x !== "object") return o;

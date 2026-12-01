@@ -1,6 +1,7 @@
 {
  "_note": "The one source for credits and licenses (Nov 18). The app's Credits and licenses page (js/about.js) shows it, and tools/make-credits.py writes the top of CREDITS.md from it. 'repo' text is for CREDITS.md only (file paths). Keep it matching LICENSE.",
  "copyright": "© 2026 Richard Wawrzonkowski. All rights reserved.",
+ "trademarks": "V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski.",
  "summary": "Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the Chicago critters are © Richard Wawrzonkowski, all rights reserved.",
  "sections": [
   {"title": "Vocabulary", "items": [

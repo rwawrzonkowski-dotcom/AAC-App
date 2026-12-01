@@ -167,7 +167,7 @@ export function newestWordsEl(em, max = 40) {
 }
 
 // ---------------------------------------------------------------- the printable clinical summary
-const FOOT = "Created with V.O.I.C.E. The data stays on the iPad unless an adult exports or prints it.";
+const FOOT = "Created with V.O.I.C.E.\u2122 \u00b7 \u00a9 2026 Richard Wawrzonkowski. The data stays on the iPad unless an adult exports or prints it.";
 
 function docHeader(title, ctx) {
   return h("header", { class: "rep-dochead" },

@@ -125,6 +125,7 @@ function makeProfile(name, stage = 1, voice = CHILD_VOICE, gridSize = 45) {
     cameraButton: "auto", matchStrictness: "medium", littleStrip: "auto", toneWheel: "off", toneSuggested: false,
     wordDial: { ...DEFAULT_WORD_DIAL }, access: cleanAccess(null), scan: cleanScan(null), stageRule: cleanStageRule(null),
     fct: cleanFct(null),
+    sendButton: false,                    // (Beta 3.51) the Send button at the end of the message bar
   };
 }
 
@@ -227,6 +228,7 @@ export async function initProfiles(board) {
     p.letterMode = p.letterMode === "sounds" ? "sounds" : "names";     // (Beta 3.28)
     p.wordPredict = p.wordPredict === true;
     p.fct = cleanFct(p.fct);                                              // (Beta 3.48: FCT mode, off)
+    p.sendButton = p.sendButton === true;                                 // (Beta 3.51: Send button, off)
     p.voice = cleanVoice(p.voice);
   }
   // Learners saved before the camera button and My things (Beta 3.1): camera button on Auto, match strictness Medium.
@@ -395,6 +397,7 @@ export async function importLearner(data, replaceId = null) {
     p.stageRule = cleanStageRule(data.stageRule);
     p.wordDial = cleanWordDial(data.wordDial);
     p.fct = cleanFct(data.fct);
+    p.sendButton = data.sendButton === true;
     // Reward pictures belong to the teaching data: when the backup has none, the learner keeps theirs.
     if (!data.teaching) keepRewards = (await db.getPrefix("photos", p.id + "|reward:")).filter((r) => r.value && r.value.blob);
     await db.delPrefix("photos", p.id + "|");
@@ -412,6 +415,7 @@ export async function importLearner(data, replaceId = null) {
     if (data.littleStrip) p.littleStrip = data.littleStrip;      // (Beta 3.18: a NEW learner from a backup now keeps these too)
     if (data.toneWheel) p.toneWheel = data.toneWheel;
     p.fct = cleanFct(data.fct);
+    p.sendButton = data.sendButton === true;
     p.access = cleanAccess(data.access);
     p.scan = cleanScan(data.scan);
     p.stageRule = cleanStageRule(data.stageRule);

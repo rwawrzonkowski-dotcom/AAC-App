@@ -7,6 +7,7 @@
 
 | Version | Date | What changed | Main files |
 |---|---|---|---|
+| **V.O.I.C.E. 3.7** | Dec 1 | **Promoted to stable**: Beta 3.50 to 3.53 (Dibs's Chicago band, Send button, trademark notices, logos as trademarks). Upgrade from 3.6 tested. Cache aac-v27; backup version 24. | repo root, CREDITS.md |
 | **Beta 3.53** | Dec 1 | **Logos claimed as trademarks** (Richard): the trademark line adds "the V.O.I.C.E. logos™"; ™ versions of every display logo in tools/logo/ with the standing rule (every new logo gets one; not app icons). | data/credits.json, LICENSE, README.md, CREDITS.md, tools/logo/ (new) |
 | **Beta 3.52** | Dec 1 | **Trademark notices** (Richard): ™ on V.O.I.C.E., the full name, Find your V.O.I.C.E.!, VOICE Pro and Dibs at their prominent spots; a trademark line on About, the credits page, CREDITS.md, README and LICENSE; © and ™ in report footers; VoiceOver skips the ™. | js/ui.js, js/setup.js, js/about.js, js/adult.js, js/reportdoc.js, js/modelsettings.js, data/credits.json, styles.css, LICENSE, README.md, CREDITS.md, tools/make-credits.py |
 | **Beta 3.51** | Dec 1 | **Send button** (Richard): shares the message through the iPad's share sheet as text and a picture of the words with their symbols; off by default per learner; free; recorded as how "send". Backup version 24. | js/sendmsg.js (new), js/app.js, js/adult.js, js/profiles.js, js/backup.js, js/everyday.js, js/reportdata.js, js/reportexport.js, index.html, styles.css |

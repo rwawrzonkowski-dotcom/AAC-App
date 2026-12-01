@@ -16,7 +16,8 @@ import {
   speak, speakMessage, initSpeech, setVoiceSettings, stopSpeech, speakSequence, isMessagePlaying, pauseMs, onSpeakingChange } from "./speech.js";
 import { createTyping } from "./keyboard.js";
 import { renderBoard, attachPressHandling, fitLabelsOnResize } from "./board.js";
-import { buildModel, getPage, pathToCore, resolvePage, posKey, gridOf, MAX_DEPTH } from "./boardmodel.js";
+import { buildModel, getPage, pathToCore, resolvePage, posKey, gridOf, MAX_DEPTH, wordKey } from "./boardmodel.js";
+import { initSend, messageChanged, sendNow } from "./sendmsg.js";
 import { loadBoardData } from "./boarddata.js";
 import {
   initProfiles, hasProfiles, listProfiles, addProfile, chooseCurrent, getCurrent, saveProfile, getPhotoUrl, setPhoto, removePhoto, newPageId, deleteAdultPage,
@@ -207,6 +208,7 @@ function barTap(el) {
     else if (el.id === "delete-btn") { stopSpeech(); state.sentence.pop(); drawMessage(); chipsChanged(false); }   // removes a whole chip
     else if (el.id === "clear-btn") { stopSpeech(); utteranceEnds("clear"); state.sentence.length = 0; typing.clearDraft(); drawMessage(); }
     else if (el.id === "show-btn") showToListener(state.sentence.map((w) => w.label).join(" "));   // Accessibility: the message for a listener
+    else if (el.id === "send-btn") sendNow();                       // Send the message (Beta 3.51, js/sendmsg.js): text + a picture with the symbols
     else if (el.id === "words-btn") {
       if (!returning && !previewing && !typing.isOpen()) {
         // (Opening the Words menu is a choice the teaching trial must classify before the page changes.)
@@ -225,6 +227,8 @@ let stopGlow = null;
 function syncAccess(profile) {
   const a = applyAccess(profile.access);
   $("show-btn").hidden = !a.listener;
+  $("send-btn").hidden = profile.sendButton !== true;              // Send button (Beta 3.51): off unless an adult turns it on
+  $("send-btn").disabled = !state.sentence.length;
   if (a.glow && !stopGlow) stopGlow = onSpeakingChange((on) => $("message-text").classList.toggle("talking", on));
   else if (!a.glow && stopGlow) { stopGlow(); stopGlow = null; $("message-text").classList.remove("talking"); }
 }
@@ -240,7 +244,7 @@ function scanGroups() {
     rows.get(r).push([c, el]);
   }
   const out = [...rows.keys()].sort((a, b) => a - b).map((r) => rows.get(r).sort((a, b) => a[0] - b[0]).map((x) => x[1]));
-  out.push([$("message-text"), $("show-btn"), $("delete-btn"), $("clear-btn")].filter(shown));
+  out.push([$("message-text"), $("show-btn"), $("send-btn"), $("delete-btn"), $("clear-btn")].filter(shown));
   return out;
 }
 function scanSettings() {
@@ -254,7 +258,7 @@ function scanChoose(el) {
   if (el.closest("#board")) onCellTap(el);
   else barTap(el);
 }
-const BAR_NAMES = { "message-text": "speak", "delete-btn": "delete", "clear-btn": "clear", "show-btn": "show" };
+const BAR_NAMES = { "message-text": "speak", "delete-btn": "delete", "clear-btn": "clear", "show-btn": "show", "send-btn": "send" };
 function scanCue(el) {
   const v = getCurrent().voice;
   const d = el.dataset && el.dataset.key ? state.cells.get(el.dataset.key) : null;
@@ -388,6 +392,8 @@ function drawMessage() {
   const box = $("message-text");
   box.scrollLeft = box.scrollWidth;   // keep the newest word in view
   updateFormsButton();
+  $("send-btn").disabled = !state.sentence.length;
+  messageChanged();                   // Send (Beta 3.51): redraw the message's picture in the background
 }
 
 // ---------- Playing the message bar ----------
@@ -1270,6 +1276,21 @@ async function start() {
 
   fitLabelsOnResize($("board"));
   // The little-word strip (Beta 3.7): tap = the head word, press and hold = its dial. Touch supports apply as on the board.
+  // Send the message (Beta 3.51): the picture uses each word's own picture (the adult's photo first) and its word-type color.
+  initSend({
+    sentence: () => state.sentence,
+    picture: (id) => {
+      const w = state.board.words[id];
+      const photo = getPhotoUrl(wordKey(id));
+      return photo ? { url: photo, photo: true, type: w && w.wordType } : w && w.image ? { url: w.image, type: w.wordType } : { url: null, type: w && w.wordType };
+    },
+    colorOf: (type) => (type && getComputedStyle(document.documentElement).getPropertyValue("--c-" + type).trim()) || "#ffffff",
+    record: (info) => {
+      const p = getCurrent();
+      if (!everyday.isRecording(p.id)) return;
+      everyday.recordWord(p.id, { wordId: null, label: "message sent", spoken: info.text, how: "send", mode: recMode(), gridSize: p.gridSize, stage: p.stage });
+    },
+  });
   fct = fctMod.init({ appEl: $("app"), stripEl: $("context-strip"), getProfile: getCurrent, saveProfile, record: recordFct,
     canRun: () => !state.editing && !state.choosing && !state.modeling && !teach.isActive() });
   attachPressHandling(little.init($("context-strip")), onLittleTap, ".lw-item",
