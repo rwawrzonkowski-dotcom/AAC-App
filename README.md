@@ -1,6 +1,6 @@
 # V.O.I.C.E.™
 
-© 2026 Richard Wawrzonkowski. All rights reserved. V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™ and Dibs™ are trademarks of Richard Wawrzonkowski. See LICENSE and CREDITS.md.
+© 2026 Richard Wawrzonkowski. All rights reserved. V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski. See LICENSE and CREDITS.md.
 
 *(Below: the developer notes, first written as "VOICE (Phase 1.8 part B)".)*
 

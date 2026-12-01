@@ -2,7 +2,7 @@
 
 © 2026 Richard Wawrzonkowski. All rights reserved. See LICENSE.
 
-V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™ and Dibs™ are trademarks of Richard Wawrzonkowski.
+V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski.
 
 Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the Chicago critters are © Richard Wawrzonkowski, all rights reserved.
 
