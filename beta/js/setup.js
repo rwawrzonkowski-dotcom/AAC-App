@@ -69,8 +69,8 @@ export function showSetup({ first = false } = {}) {
     const screen = h("div", { class: "setup-screen", id: "setup-screen", role: "dialog", "aria-label": first ? "Set up V.O.I.C.E." : "Add a learner" },
       h("div", { class: "setup-card" },
         // First setup (Nov 17): "Find your V.O.I.C.E.!" with the full name and a plain line; adding a learner later: "Add a learner".
-        h("h1", { text: first ? "Find your V.O.I.C.E.!" : "Add a learner" }),
-        first ? h("p", { class: "setup-fullname", id: "setup-fullname", text: FULL_NAME }) : null,
+        h("h1", { text: first ? "Find your V.O.I.C.E.!\u2122" : "Add a learner" }),      // (Dec 1: slogan claimed as a trademark)
+        first ? h("p", { class: "setup-fullname", id: "setup-fullname", text: FULL_NAME + "\u2122" }) : null,
         first ? h("p", { class: "setup-lead", id: "setup-lead", text: "Let's set up your first learner." }) : null,
         h("div", { class: "setup-name-row" },
           h("label", { for: "setup-name", text: first ? "Learner name (optional)" : "Learner name" }), nameIn),

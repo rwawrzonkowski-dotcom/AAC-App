@@ -87,7 +87,7 @@ export function openAdultMenu({ board, startAt, onLearnerChanged, onVocabChanged
 
   const o = openOverlay([
     h("div", { class: "menu-head" },
-      h("h1", {}, "V.O.I.C.E.", h("small", { class: "version-label", id: "version-label", text: VERSION_LABEL })),
+      h("h1", {}, "V.O.I.C.E.\u2122", h("small", { class: "version-label", id: "version-label", text: VERSION_LABEL })),
       viewRow,
       h("button", { type: "button", class: "btn primary", id: "menu-close-top", text: "Close", onclick: close })),
     h("div", { class: "set-split" }, nav, detail),

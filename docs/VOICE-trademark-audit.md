@@ -45,3 +45,7 @@
 1. Clearance search for V.O.I.C.E. and Dibs in software and education classes (USPTO trademark search, plus App Store and Google Play names).
 2. Decide which marks to register federally (each costs a filing fee per class); after registration, switch ™ to ® only for the registered goods and services.
 3. Attorney check of LICENSE, the trademark line and the paid tiers.
+
+## Decision and what was done (Dec 1)
+
+Richard claimed: V.O.I.C.E., Variable Output for Individualized Communication and Expression, Find your V.O.I.C.E.!, VOICE Pro and Dibs (the logo was not named). Built in Beta 3.52 as listed above (setup, About, adult menu header, critter picker, credits page, report footers, LICENSE, README, CREDITS.md). Still to do: the website, the logo (if claimed), clearance search and attorney check before the App Store.

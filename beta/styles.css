@@ -1623,3 +1623,6 @@ html[data-motion="reduce"] .fct-fill { transition: none; }
 .send-body { padding: 14px 20px; }
 .send-body .send-text { font-size: 1.3em; font-weight: 700; }
 #send-btn { background: #dbeafe; }
+
+/* trademark sign (Dec 1): small and raised; hidden from VoiceOver by js/ui.js */
+.tm { font-size: 0.55em; vertical-align: 0.6em; line-height: 0; margin-left: 0.05em; font-weight: inherit; }

@@ -1,4 +1,8 @@
-# VOICE (Phase 1.8 part B)
+# V.O.I.C.E.™
+
+© 2026 Richard Wawrzonkowski. All rights reserved. V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™ and Dibs™ are trademarks of Richard Wawrzonkowski. See LICENSE and CREDITS.md.
+
+*(Below: the developer notes, first written as "VOICE (Phase 1.8 part B)".)*
 
 **VOICE** stands for **Variable Output for Individualized Communication and Expression**. It is a free, offline communication board for children who are new to AAC
 (augmentative and alternative communication). Built for iPad, in landscape.

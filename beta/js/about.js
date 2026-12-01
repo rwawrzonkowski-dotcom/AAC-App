@@ -28,6 +28,7 @@ export function openCredits(C) {
     h("div", { class: "menu-body", id: "credits-body" },
       h("section", { class: "panel" },
         h("p", { class: "about-copyright", text: C.copyright }),
+        C.trademarks ? h("p", { id: "credits-trademarks", text: C.trademarks }) : null,
         h("p", { text: C.summary })),
       ...C.sections.map((s) => h("section", { class: "panel" },
         h("h2", { text: s.title }),
@@ -103,15 +104,16 @@ export async function openAbout() {
 
   const o = openOverlay([
     h("div", { class: "menu-head" },
-      h("h1", {}, "About V.O.I.C.E."),
+      h("h1", {}, "About V.O.I.C.E.\u2122"),
       h("button", { type: "button", class: "btn primary", id: "about-close", text: "Close", onclick: () => o.close() })),
     h("div", { class: "menu-body" },
       h("section", { class: "panel", id: "about-intro" },
         h("h2", { class: "about-title", text: "V.O.I.C.E." }),
-        h("p", { class: "about-full", text: FULL_NAME }),
+        h("p", { class: "about-full", text: FULL_NAME + "\u2122" }),
         h("p", { text: ONE_LINE })),
       creator, linkSection, credits, privacy,
       C ? h("p", { class: "about-copyright", id: "about-copyright", text: C.copyright + " Pictures, fonts and software from others are used under their own licenses." }) : null,
+      C && C.trademarks ? h("p", { class: "about-copyright", id: "about-trademarks", text: C.trademarks }) : null,
       h("p", { class: "version-label about-version", id: "about-version", text: VERSION_LABEL })),
   ], { sheetClass: "menu about" });
 }

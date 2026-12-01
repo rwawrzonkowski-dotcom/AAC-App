@@ -23,7 +23,7 @@ for wid, w in board["words"].items():
 cpath = os.path.join(ROOT, "beta", "data", "credits.json")
 if not os.path.exists(cpath): cpath = os.path.join(ROOT, "data", "credits.json")
 C = json.load(open(cpath, encoding="utf-8"))
-lines = ["# Credits", "", C["copyright"] + " See LICENSE.", "", C["summary"], ""]
+lines = ["# Credits", "", C["copyright"] + " See LICENSE.", ""] + ([C["trademarks"], ""] if C.get("trademarks") else []) + [C["summary"], ""]
 for sec in C["sections"]:
     lines += ["## " + sec["title"], ""]
     if sec.get("intro"): lines += [sec["intro"], ""]

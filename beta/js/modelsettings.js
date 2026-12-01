@@ -87,7 +87,7 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
         if (isTrain(a) !== isTrain(m.animal)) m.accessory = isTrain(a) ? LINES[0].id : "none";
         m.animal = a; persist(); refresh();
       },
-    }, thumb, h("span", { class: "animal-name", text: info.name }), h("span", { class: "animal-story", text: info.story }));
+    }, thumb, h("span", { class: "animal-name", text: a === "dibs" ? info.name + "\u2122" : info.name }), h("span", { class: "animal-story", text: info.story }));
   });
 
   const canColor = !own && recolorable(m.animal);
