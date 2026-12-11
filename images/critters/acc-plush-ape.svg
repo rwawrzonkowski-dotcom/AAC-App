@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- Punch's stuffed friend: an orange plush ape (original drawing). -->
+<g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="74" rx="24" ry="20" fill="#d86a2c"/>
+<circle cx="21" cy="34" r="8" fill="#f4c9a4"/><circle cx="79" cy="34" r="8" fill="#f4c9a4"/>
+<path d="M50 8Q76 8 78 34Q80 58 50 60Q20 58 22 34Q24 8 50 8Z" fill="#d86a2c"/>
+<path d="M40 10q4-6 10-2q6-5 10 2" fill="#d86a2c"/>
+<path d="M50 26Q68 24 68 42Q68 56 50 56Q32 56 32 42Q32 24 50 26Z" fill="#f4c9a4"/>
+<path d="M44 49q6 4 12 0" fill="none" stroke-width="2.4"/>
+<path d="M30 80q4 3 8 1M62 81q4 2 8-1M44 70q6 3 12 0" fill="none" stroke="#9c4518" stroke-width="2.2"/>
+</g>
+<circle cx="42" cy="37" r="6" fill="#fff" stroke="#3d3a4f" stroke-width="2"/><circle cx="42" cy="37" r="3.4" fill="#211d2b"/>
+<circle cx="58" cy="37" r="6" fill="#fff" stroke="#3d3a4f" stroke-width="2"/><circle cx="58" cy="37" r="3.4" fill="#211d2b"/>
+<circle cx="41" cy="35.8" r="1.1" fill="#fff"/><circle cx="57" cy="35.8" r="1.1" fill="#fff"/>
+<ellipse cx="50" cy="44.5" rx="2.6" ry="1.6" fill="#3d3a4f"/>
+</svg>

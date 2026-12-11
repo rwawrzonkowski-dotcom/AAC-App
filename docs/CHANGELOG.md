@@ -7,6 +7,7 @@
 
 | Version | Date | What changed | Main files |
 |---|---|---|---|
+| **V.O.I.C.E. 3.8** | Dec 11 | **Promoted to stable**: Beta 3.54 (Punch the snow monkey with a stuffed friend). Upgrade from 3.7 tested. Cache aac-v28; backup version 24. | repo root, CREDITS.md |
 | **Beta 3.54** | Dec 11 | **Punch the snow monkey** (Richard): a new model critter in tribute to Punch (2025–2026), hugging a stuffed friend the adult picks (orange ape by default, teddy bear, bunny, Little Dibs); his fur recolors like the others; picker label "Choose a critter"; costume row reads "Stuffed friend" for him. Credits notice (tribute; not affiliated with Ichikawa City Zoo or Lincoln Park Zoo). Announcement images in tools/social/. No backup change (older versions read Punch as Dibs). | images/critters/punch.svg, images/critters/acc-plush-*.svg, js/critters.js, js/modelsettings.js, data/credits.json |
 | **V.O.I.C.E. 3.7** | Dec 1 | **Promoted to stable**: Beta 3.50 to 3.53 (Dibs's Chicago band, Send button, trademark notices, logos as trademarks). Upgrade from 3.6 tested. Cache aac-v27; backup version 24. | repo root, CREDITS.md |
 | **Beta 3.53** | Dec 1 | **Logos claimed as trademarks** (Richard): the trademark line adds "the V.O.I.C.E. logos™"; ™ versions of every display logo in tools/logo/ with the standing rule (every new logo gets one; not app icons). | data/credits.json, LICENSE, README.md, CREDITS.md, tools/logo/ (new) |

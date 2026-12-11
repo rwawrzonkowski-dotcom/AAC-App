@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- Stuffed friend: a teddy bear (original drawing). -->
+<g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="75" rx="24" ry="19" fill="#c08a55"/>
+<ellipse cx="50" cy="77" rx="12" ry="11" fill="#ecd3ad" stroke="none"/>
+<circle cx="27" cy="16" r="10" fill="#c08a55"/><circle cx="73" cy="16" r="10" fill="#c08a55"/>
+<circle cx="27" cy="16" r="5" fill="#ecd3ad" stroke="none"/><circle cx="73" cy="16" r="5" fill="#ecd3ad" stroke="none"/>
+<circle cx="50" cy="35" r="25" fill="#c08a55"/>
+<ellipse cx="50" cy="45" rx="11" ry="8.5" fill="#ecd3ad"/>
+<path d="M46 49q4 3 8 0" fill="none" stroke-width="2.2"/>
+<path d="M38 58L50 62L62 58L62 66L50 62L38 66Z" fill="#e05a6b" stroke-width="2"/>
+</g>
+<circle cx="40" cy="31" r="3.6" fill="#211d2b"/><circle cx="60" cy="31" r="3.6" fill="#211d2b"/>
+<circle cx="39" cy="30" r="1.1" fill="#fff"/><circle cx="59" cy="30" r="1.1" fill="#fff"/>
+<ellipse cx="50" cy="42" rx="3.6" ry="2.4" fill="#3d3a4f"/>
+</svg>

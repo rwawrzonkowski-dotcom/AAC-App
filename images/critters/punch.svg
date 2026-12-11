@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- Punch: V.O.I.C.E. model critter (Beta 3.54), a snow monkey. A tribute to Punch (2025-2026). class="body" parts take the chosen body color.
+     His stuffed friend and the arms that hug it are added by js/critters.js. -->
+<g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="37" cy="91" rx="9" ry="5" fill="#c98b84"/><ellipse cx="63" cy="91" rx="9" ry="5" fill="#c98b84"/>
+<path d="M25 72Q22 56 34 53Q50 49 66 53Q78 56 75 72Q76 88 62 90L38 90Q24 88 25 72Z" class="body" fill="#a8998a"/>
+<circle cx="26" cy="38" r="6" fill="#f2a9a2"/><circle cx="74" cy="38" r="6" fill="#f2a9a2"/>
+<path d="M50 11Q60 9 64 15Q72 15 73 25Q78 31 74 40Q74 56 50 59Q26 56 26 40Q22 31 27 25Q28 15 36 15Q40 9 50 11Z" class="body" fill="#b5a593"/>
+<path d="M44 12Q47 5 50 11Q53 4 57 12" class="body" fill="#b5a593"/>
+<path d="M50 24Q40 19 35 27Q30 38 36 48Q42 56 50 55Q58 56 64 48Q70 38 65 27Q60 19 50 24Z" fill="#f2a9a2"/>
+<path d="M34 64q4 3 8 1M58 65q4 2 8-1M44 76q3 2 6 0" fill="none" stroke="#6f6254" stroke-width="2"/>
+<path d="M38 28q4-3 8 0M54 28q4-3 8 0" fill="none" stroke-width="2.2"/>
+<path d="M45 49q5 3 10 0" fill="none" stroke-width="2.2"/>
+</g>
+<circle cx="42" cy="36" r="5.8" fill="#9a6a3c" stroke="#3d3a4f" stroke-width="2"/><circle cx="42" cy="36" r="3" fill="#211d2b"/><circle cx="41" cy="34.6" r="1.1" fill="#fff"/>
+<circle cx="58" cy="36" r="5.8" fill="#9a6a3c" stroke="#3d3a4f" stroke-width="2"/><circle cx="58" cy="36" r="3" fill="#211d2b"/><circle cx="57" cy="34.6" r="1.1" fill="#fff"/>
+<ellipse cx="48" cy="44" rx="1.1" ry="1.4" fill="#3d3a4f"/><ellipse cx="52" cy="44" rx="1.1" ry="1.4" fill="#3d3a4f"/>
+<ellipse cx="36" cy="44" rx="3.4" ry="2" fill="#ef8c86" opacity=".7"/><ellipse cx="64" cy="44" rx="3.4" ry="2" fill="#ef8c86" opacity=".7"/>
+</svg>

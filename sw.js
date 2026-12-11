@@ -1,6 +1,6 @@
 // Service worker: caches every app file so the board works offline.
 // When you change any file, bump CACHE_VERSION so devices pick up the update.
-const CACHE_VERSION = "aac-v27";
+const CACHE_VERSION = "aac-v28";
 // Object recognition for Scenes (beta 3.0): the TensorFlow.js library and the COCO-SSD model (about 19 MB) are NOT in the install list
 // below. They are kept in this separate cache the first time they are used (or when the adult taps "Download object recognition for
 // offline use"), so a normal update never re-downloads them and the activate step below never deletes this cache.
@@ -18,7 +18,7 @@ const FILES = [
   "LICENSE?v=b67b5782c9",
   "data/about.json?v=04e5792026",
   "data/core-board.json?v=39f6cdcfe8",
-  "data/credits.json?v=018eeddc10",
+  "data/credits.json?v=7bae1e7a12",
   "data/embed-mean.json?v=ebde647933",
   "data/image-sources.json?v=94dc72a9b1",
   "data/scene-places.json?v=f02a8f2075",
@@ -45,6 +45,10 @@ const FILES = [
   "images/critters/acc-cap-blue.svg?v=d52b270eda",
   "images/critters/acc-football.svg?v=e17b4a6eae",
   "images/critters/acc-horns.svg?v=f6d53cf013",
+  "images/critters/acc-plush-ape.svg?v=ef5e39ec6b",
+  "images/critters/acc-plush-bear.svg?v=79ecb0fcb2",
+  "images/critters/acc-plush-bunny.svg?v=0357a13a72",
+  "images/critters/acc-plush-pigeon.svg?v=f6ecfda16c",
   "images/critters/acc-scarf.svg?v=ccb393a10f",
   "images/critters/acc-stick.svg?v=eb61ffbd03",
   "images/critters/chance.svg?v=b523215f4d",
@@ -52,6 +56,7 @@ const FILES = [
   "images/critters/hiram.svg?v=1501faf3e8",
   "images/critters/ivy.svg?v=152eba5ab3",
   "images/critters/monty.svg?v=4d1d0cb317",
+  "images/critters/punch.svg?v=760b770d07",
   "images/critters/sue.svg?v=b48a5919cf",
   "images/critters/train.svg?v=b32d31a6f9",
   "images/symbols/a-birds.svg?v=adea6ad868",
@@ -1556,8 +1561,8 @@ const FILES = [
   "js/boarddata.js?v=0dc40b9d78",
   "js/boardmodel.js?v=a5ac8a084f",
   "js/camerabtn.js?v=65ff571ae0",
-  "js/channel.js?v=574c790105",
-  "js/critters.js?v=de320f311e",
+  "js/channel.js?v=c2e7ef9868",
+  "js/critters.js?v=277bdac852",
   "js/datapanel.js?v=9d732dde59",
   "js/datawarning.js?v=35e21da07c",
   "js/db.js?v=44c9f55183",
@@ -1580,7 +1585,7 @@ const FILES = [
   "js/migrate.js?v=113eef8d35",
   "js/modelprompt.js?v=69af705fd9",
   "js/modelsentence.js?v=20412441a9",
-  "js/modelsettings.js?v=42b6ff885b",
+  "js/modelsettings.js?v=53e7b0a882",
   "js/numberwords.js?v=52f41a7a84",
   "js/photoboxes.js?v=0250b9f5f6",
   "js/predict.js?v=400e6a9e74",
