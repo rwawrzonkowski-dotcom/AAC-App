@@ -2,7 +2,7 @@
  "_note": "The one source for credits and licenses (Nov 18). The app's Credits and licenses page (js/about.js) shows it, and tools/make-credits.py writes the top of CREDITS.md from it. 'repo' text is for CREDITS.md only (file paths). Keep it matching LICENSE.",
  "copyright": "© 2026 Richard Wawrzonkowski. All rights reserved.",
  "trademarks": "V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski.",
- "summary": "Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the Chicago critters are © Richard Wawrzonkowski, all rights reserved.",
+ "summary": "Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the model critters are © Richard Wawrzonkowski, all rights reserved.",
  "sections": [
   {"title": "Vocabulary", "items": [
    {"name": "Universal Core vocabulary", "by": "Center for Literacy and Disability Studies, University of North Carolina at Chapel Hill", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "url": "https://www.project-core.com",
@@ -14,7 +14,7 @@
     "repo": "Files in `images/symbols/` are unmodified copies, renamed to the word they show."},
    {"name": "OpenMoji", "by": "All emojis designed by OpenMoji, the open-source emoji and icon project", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "url": "https://openmoji.org",
     "repo": "Color SVGs from the `openmoji` npm package, unmodified, renamed to the word they show."},
-   {"name": "Pictures drawn for V.O.I.C.E.", "by": "© 2026 Richard Wawrzonkowski", "license": "All rights reserved", "licenseUrl": "", "note": "This covers the V.O.I.C.E. logo and app icon, the seven Chicago critters (Dibs, Chance, Ivy, Hiram, Monty, Sue and the L) with their costumes and L line colors, and the few button pictures drawn for the app. They are not covered by CC BY-SA. Copies released before November 27, 2026 were shared under CC BY-SA 4.0, and that license still applies to those copies.", "repo": "Listed as \"This project\" in the tables below; the app icon masters are `tools/icon/voice-icon.svg` (logo pack, Nov 27, 2026); the critters are in `images/critters/`."}
+   {"name": "Pictures drawn for V.O.I.C.E.", "by": "© 2026 Richard Wawrzonkowski", "license": "All rights reserved", "licenseUrl": "", "note": "This covers the V.O.I.C.E. logo and app icon, the model critters (the Chicago critters Dibs, Chance, Ivy, Hiram, Monty, Sue and the L, and Punch the snow monkey) with their costumes, L line colors and stuffed friends, and the few button pictures drawn for the app. They are not covered by CC BY-SA. Copies released before November 27, 2026 were shared under CC BY-SA 4.0, and that license still applies to those copies.", "repo": "Listed as \"This project\" in the tables below; the app icon masters are `tools/icon/voice-icon.svg` (logo pack, Nov 27, 2026); the critters are in `images/critters/`."}
   ]},
   {"title": "Fonts", "intro": "Three optional fonts for the child's screen (Adult menu > Accessibility).", "items": [
    {"name": "Atkinson Hyperlegible", "by": "© 2020 Braille Institute of America, Inc.", "license": "SIL Open Font License 1.1", "licenseUrl": "https://openfontlicense.org", "url": "https://www.brailleinstitute.org/freefont", "repo": "Full text: `fonts/OFL-atkinson-hyperlegible.txt`."},
@@ -29,6 +29,7 @@
  "notices": [
   "Button colors follow the Modified Fitzgerald Key, a general convention.",
   "The Chicago critters nod to Chicago animals and places but are original drawings. V.O.I.C.E. is not affiliated with any team, school, museum or the CTA.",
+  "Punch the critter is a tribute to Punch (2025–2026), the Japanese macaque at Ichikawa City Zoo who hugged a stuffed orangutan. The critter and his stuffed friends are original drawings. V.O.I.C.E. is not affiliated with Ichikawa City Zoo or Lincoln Park Zoo.",
   "V.O.I.C.E. supports, but does not replace, an individualized AAC assessment by a speech-language pathologist or team. It is not medical advice."
  ]
 }

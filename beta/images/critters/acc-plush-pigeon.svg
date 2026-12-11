@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- Stuffed friend: a little plush Dibs (original drawing). -->
+<g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="70" rx="26" ry="23" fill="#b9bed1"/>
+<path d="M25 64Q16 78 28 88Q36 86 36 76Z" fill="#a1a8c0"/><path d="M75 64Q84 78 72 88Q64 86 64 76Z" fill="#a1a8c0"/>
+<ellipse cx="50" cy="75" rx="14" ry="14" fill="#d6d9e6" stroke="none"/>
+<path d="M30 52Q50 64 70 52L69 59Q50 70 31 59Z" fill="#ffffff"/>
+<circle cx="50" cy="32" r="23" fill="#a2a9c0"/>
+</g>
+<path d="M31 55.5Q50 67 69 55.5" fill="none" stroke="#8ccbe9" stroke-width="1.6"/>
+<circle cx="40" cy="31" r="7" fill="#f2903f" stroke="#3d3a4f" stroke-width="2"/><circle cx="60" cy="31" r="7" fill="#f2903f" stroke="#3d3a4f" stroke-width="2"/>
+<circle cx="40" cy="31" r="3.4" fill="#211d2b"/><circle cx="60" cy="31" r="3.4" fill="#211d2b"/>
+<circle cx="39" cy="30" r="1.1" fill="#fff"/><circle cx="59" cy="30" r="1.1" fill="#fff"/>
+<path d="M45 41h10l-5 9Z" fill="#4b4a5e" stroke="#3d3a4f" stroke-width="2" stroke-linejoin="round"/>
+</svg>

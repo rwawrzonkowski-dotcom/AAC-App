@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Lexend;font-weight:400;src:url(fonts/lexend-latin-400-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:700;src:url(fonts/lexend-latin-700-normal.woff2)}
+@font-face{font-family:Atk;font-weight:400;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2)}
+@font-face{font-family:Atk;font-weight:700;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{background:#fbf6ea;color:#2a2350;font-family:Lexend;overflow:hidden}
+.post{position:relative;width:1080px;height:1080px;overflow:hidden;background:#fbf6ea}
+.post.story{height:1920px}
+.blob{position:absolute;border-radius:50%;background:#e0d0f3}
+.dot{position:absolute;border-radius:50%;background:#2a2350;opacity:.07}
+svg{display:block}
+.logo{position:absolute}
+h1{font-weight:700;letter-spacing:-1px;line-height:1}
+.sub{font-weight:400}
+.tm{font-size:.45em;vertical-align:.9em;margin-left:2px}
+.punch{position:absolute}
+.pick h2{font-weight:700}
+.grid{display:grid;gap:18px}
+.pl{display:flex;flex-direction:column;align-items:center;font-family:Atk;font-weight:700;color:#2a2350}
+.pl .ring{border-radius:50%;background:#fffdf8;border:5px solid #2a2350;box-shadow:0 6px 0 #2a2350;display:flex;align-items:center;justify-content:center}
+.mem{font-family:Atk;color:#4a4270;line-height:1.35}
+.heart{color:#d65a7a}
+.url{font-family:Atk;font-weight:700;color:#2a2350;opacity:.85}
+</style></head><body>
+<div id="out"></div>
+<script type="module">
+import { critterSvg } from "./js/critters.js";
+const logo = await (await fetch("../tools/logo/voice-logo-tm.svg")).text();
+const punch = await critterSvg("punch", "plush-ape");
+const plush = async (n) => (await (await fetch(`images/critters/acc-${n}.svg`)).text());
+const P = [["plush-ape","Orange ape"],["plush-bear","Teddy bear"],["plush-bunny","Bunny"],["plush-pigeon","Little Dibs™"]];
+const pl = async (size, font) => (await Promise.all(P.map(async ([n, t]) =>
+  `<div class="pl" style="font-size:${font}px;gap:10px"><div class="ring" style="width:${size}px;height:${size}px"><div style="width:${size*0.74}px;height:${size*0.74}px">${(await plush(n)).replace('<svg ', '<svg width="100%" height="100%" ')}</div></div>${t}</div>`))).join("");
+const big = (svg, w) => svg.replace('<svg ', `<svg width="${w}" height="${w}" `);
+const mode = new URLSearchParams(location.search).get("m");
+const VO = 'V.O.I.C.E.<span class="tm">™</span>';
+const MEM = 'In loving memory of Punch (2025–2026), the little snow monkey who showed the world how much a hug can help. <span class="heart">♥</span>';
+const URL_ = "rwawrzonkowski-dotcom.github.io/voice";
+let html;
+if (mode === "story") {
+  html = `<div class="post story">
+   <div class="blob" style="width:860px;height:860px;left:110px;top:570px"></div>
+   <div class="dot" style="width:60px;height:60px;left:80px;top:630px"></div><div class="dot" style="width:34px;height:34px;left:960px;top:690px"></div><div class="dot" style="width:46px;height:46px;left:950px;top:1330px"></div>
+   <div class="logo" style="left:427px;top:90px">${big(logo, 200).replace('width="200" height="200"','width="226" height="200"')}</div>
+   <div style="position:absolute;top:320px;width:100%;text-align:center">
+     <h1 style="font-size:150px">Meet Punch!</h1>
+     <p class="sub" style="font-size:48px;margin-top:22px">Our newest model friend in ${VO}</p></div>
+   <div class="punch" style="left:70px;top:490px">${big(punch, 940)}</div>
+   <div class="pick" style="position:absolute;top:1420px;width:100%;text-align:center">
+     <h2 style="font-size:46px;margin-bottom:22px">Pick his stuffed friend</h2>
+     <div class="grid" style="grid-template-columns:repeat(4,190px);justify-content:center;gap:34px">${await pl(160, 28)}</div></div>
+   <p class="mem" style="position:absolute;top:1715px;left:90px;right:90px;text-align:center;font-size:30px">${MEM}</p>
+   <p class="url" style="position:absolute;top:1810px;width:100%;text-align:center;font-size:26px">${URL_}</p>
+  </div>`;
+} else {
+  html = `<div class="post">
+   <div class="blob" style="width:620px;height:620px;left:10px;top:262px"></div>
+   <div class="dot" style="width:44px;height:44px;left:620px;top:300px"></div><div class="dot" style="width:28px;height:28px;left:40px;top:300px"></div>
+   <div class="logo" style="left:56px;top:50px">${big(logo, 150).replace('width="150" height="150"','width="170" height="150"')}</div>
+   <div style="position:absolute;left:250px;top:62px">
+     <h1 style="font-size:110px">Meet Punch!</h1>
+     <p class="sub" style="font-size:38px;margin-top:14px">Our newest model friend in ${VO}</p></div>
+   <div class="punch" style="left:0px;top:255px">${big(punch, 640)}</div>
+   <div class="pick" style="position:absolute;left:640px;top:300px;width:400px;text-align:center">
+     <h2 style="font-size:38px;margin-bottom:22px;line-height:1.15">Pick his<br>stuffed friend</h2>
+     <div class="grid" style="grid-template-columns:repeat(2,175px);justify-content:center;gap:22px 30px">${await pl(150, 26)}</div></div>
+   <p class="mem" style="position:absolute;top:915px;left:70px;right:70px;text-align:center;font-size:29px">${MEM}</p>
+   <p class="url" style="position:absolute;bottom:26px;width:100%;text-align:center;font-size:24px">${URL_}</p>
+  </div>`;
+}
+document.getElementById("out").innerHTML = html;
+await document.fonts.ready; document.body.dataset.done = 1;
+</script></body></html>

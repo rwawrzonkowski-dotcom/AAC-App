@@ -12,7 +12,8 @@
 // A learner's own picture (if any) is stored like a button photo under the key "critter".
 
 // The Chicago critters (Beta 3.31). Dibs the pigeon is the default and also gives adults tips (js/dibs.js).
-export const ANIMALS = ["dibs", "chance", "ivy", "hiram", "monty", "sue", "train"];
+// Beta 3.54: Punch the snow monkey, a tribute to Punch (2025-2026), with his stuffed friend.
+export const ANIMALS = ["dibs", "chance", "ivy", "hiram", "monty", "sue", "train", "punch"];
 export const CRITTER_INFO = {
   dibs:   { name: "Dibs",   story: "A Chicago pigeon. Dibs on the parking spot!" },
   chance: { name: "Chance", story: "Chance the Snapper, the Humboldt Park alligator." },
@@ -21,7 +22,11 @@ export const CRITTER_INFO = {
   monty:  { name: "Monty",  story: "Monty and Rose, the Montrose Beach piping plovers." },
   sue:    { name: "Sue",    story: "Sue the T. rex, the Field Museum's famous skeleton." },
   train:  { name: "The L",  story: "Chicago's L train. Doors closing!" },
+  punch:  { name: "Punch",  story: "A snow monkey who hugs his stuffed friend. Snow monkeys live at Lincoln Park Zoo too." },
 };
+// Punch wears no costume: his choice is which stuffed friend he hugs (the orange ape first, like the real Punch's).
+export const PLUSHES = ["plush-ape", "plush-bear", "plush-bunny", "plush-pigeon"];
+export const isPunch = (animal) => animal === "punch";
 // The L (Beta 3.32) wears no costume: its "costume" choice is which L line it runs on, which colors its sign and stripe.
 export const LINES = [
   { id: "line-red",    name: "Red Line",    value: "#c60c30", line: "Red Line: Howard to 95th/Dan Ryan." },
@@ -35,7 +40,7 @@ export const LINES = [
 ];
 export const isTrain = (animal) => animal === "train";
 /** The costume choices for a critter: the L lines for the L, the costumes for everyone else. */
-export const costumesFor = (animal) => (isTrain(animal) ? LINES.map((l) => l.id) : ACCESSORIES);
+export const costumesFor = (animal) => (isTrain(animal) ? LINES.map((l) => l.id) : isPunch(animal) ? PLUSHES : ACCESSORIES);
 /** A costume's (or L line's) name and its little comment. */
 export const costumeInfo = (id) => { const l = LINES.find((x) => x.id === id); return l ? { name: l.name, line: l.line } : COSTUME_INFO[id] || COSTUME_INFO.none; };
 const lineColor = (id) => (LINES.find((x) => x.id === id) || LINES[0]).value;
@@ -49,6 +54,10 @@ export const COSTUME_INFO = {
   football:    { name: "Football",            line: "A blue and orange football." },
   stick:       { name: "Hockey stick",        line: "A red and black hockey stick." },
   scarf:       { name: "Myrtle & gold scarf", line: "Feeling fearless and bold!" },
+  "plush-ape":    { name: "Orange ape",  line: "His very first stuffed friend." },
+  "plush-bear":   { name: "Teddy bear",  line: "A soft teddy bear to hug." },
+  "plush-bunny":  { name: "Bunny",       line: "A floppy-eared bunny." },
+  "plush-pigeon": { name: "Little Dibs", line: "A plush Dibs. Best friends!" },
 };
 // Old choices (before Beta 3.31) -> the new critter or costume.
 const OLD_ANIMAL = { puppy: "hiram", owl: "monty", frog: "chance", kitten: "dibs", bunny: "dibs" };
@@ -112,7 +121,13 @@ const RAISE = { stick: 18 };
 const HAND = { dibs: ["#a1a8c0", true], chance: ["#5c9a4a", true], ivy: ["#7d6b58", true], hiram: ["#f4ece0", false], monty: ["#c2ad87", true], sue: ["#efe4cc", false] };
 // The critter drawings are 100 x 100; the picture shows a little more (room above the head for hats and horns, and at the sides).
 export const CRITTER_VIEWBOX = "-8 -16 116 116";
-const OUTLINE = 2.8;    // costume outline thickness in the critter's own units (the critters use 3)
+const OUTLINE = 2.8;
+// Punch's stuffed friend: where its middle goes on Punch, and its size. His arms are drawn over it.
+const PUNCH_PLUSH = [50, 73.5, 0.54];
+const PUNCH_ARMS = '<g stroke="#3d3a4f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">' +
+  '<path class="body" fill="#a8998a" d="M28 58Q17 72 25 85Q30 90 36 87L35 80Q31 80 30 76Q28 68 33 61Z"/>' +
+  '<path class="body" fill="#a8998a" d="M72 58Q83 72 75 85Q70 90 64 87L65 80Q69 80 70 76Q72 68 67 61Z"/>' +
+  '<ellipse cx="36.5" cy="83.5" rx="4.4" ry="3.8" fill="#c98b84"/><ellipse cx="63.5" cy="83.5" rx="4.4" ry="3.8" fill="#c98b84"/></g>';    // costume outline thickness in the critter's own units (the critters use 3)
 
 // ---------- Checking settings (used when restoring a backup) ----------
 const pick = (v, list, fallback) => (list.includes(v) ? v : fallback);
@@ -126,6 +141,7 @@ export function cleanModel(raw) {
   const m = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
   const out = cleanFields(m);
   out.accessory = isTrain(out.animal) ? pick(m.accessory, costumesFor("train"), LINES[0].id)
+    : isPunch(out.animal) ? pick(m.accessory, PLUSHES, PLUSHES[0])
     : pick(OLD_ACCESSORY[m.accessory] ?? m.accessory, ACCESSORIES, DEFAULT_MODEL.accessory);
   return out;
 }
@@ -166,7 +182,7 @@ const inner = (svg) => (/<svg[^>]*>([\s\S]*)<\/svg>/.exec(svg) || [])[1] || "";
 
 // Start loading all the drawings now, so a critter can appear instantly later.
 export function preloadCritterArt() {
-  return Promise.all([...ANIMALS, ...ACCESSORIES.filter((a) => a !== "none").map((a) => "acc-" + a)].map((n) => loadSvg(n))).catch(() => {});
+  return Promise.all([...ANIMALS, ...[...ACCESSORIES, ...PLUSHES].filter((a) => a !== "none").map((a) => "acc-" + a)].map((n) => loadSvg(n))).catch(() => {});
 }
 
 // The finished SVG text for one animal with an optional accessory.
@@ -188,6 +204,14 @@ export async function critterSvg(animal, accessory) {
       const [fill, body] = HAND[animal];
       acc += `<ellipse${body ? ' class="body"' : ""} cx="${x}" cy="${y}" rx="4.6" ry="4" fill="${fill}" stroke="#3d3a4f" stroke-width="2.4"/>`;
     }
+  }
+  if (isPunch(animal)) {
+    // Punch hugs his stuffed friend: the plush sits on his tummy and his arms (body color) wrap around it.
+    const plush = PLUSHES.includes(accessory) ? accessory : PLUSHES[0];
+    const [x, y, s] = PUNCH_PLUSH;
+    acc = `<g transform="translate(${x} ${y}) scale(${s}) translate(-50 -50)">` +
+      inner(await loadSvg("acc-" + plush)).replace(/stroke-width="([\d.]+)"/g, (m, w) => `stroke-width="${(0.8 * OUTLINE * Number(w) / 3 / s).toFixed(2)}"`) +
+      `</g>` + PUNCH_ARMS;
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${CRITTER_VIEWBOX}" aria-hidden="true">` +
          inner(await loadSvg(animal)) + acc + `</svg>`;

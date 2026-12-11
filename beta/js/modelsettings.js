@@ -84,7 +84,8 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
       "aria-label": `${info.name}: ${info.story}`, disabled: own,
       onclick: () => {
         // The L's choices are its lines; switching to or from it starts that list fresh.
-        if (isTrain(a) !== isTrain(m.animal)) m.accessory = isTrain(a) ? LINES[0].id : "none";
+        // Punch's choices are stuffed friends (Beta 3.54): a costume that does not fit the new critter starts fresh.
+        if (!costumesFor(a).includes(m.accessory)) m.accessory = costumesFor(a)[0];
         m.animal = a; persist(); refresh();
       },
     }, thumb, h("span", { class: "animal-name", text: a === "dibs" ? info.name + "\u2122" : info.name }), h("span", { class: "animal-story", text: info.story }));
@@ -134,10 +135,10 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
 
     h("div", { class: "mp-critter" },
       h("h3", { text: "Critter" }),
-      h("div", { class: "field" }, h("label", { text: "Choose a Chicago critter" }), h("div", { class: "seg-row mp-seg mp-animals" }, animalThumbs)),
+      h("div", { class: "field" }, h("label", { text: "Choose a critter" }), h("div", { class: "seg-row mp-seg mp-animals" }, animalThumbs)),
       h("div", { class: "field" }, h("label", { text: "Color" }), h("div", { class: "mp-swatches" }, swatches),
         recolorable(m.animal) ? null : h("p", { class: "muted", text: isTrain(m.animal) ? "The L takes its color from the line you pick below." : "Sue is a skeleton, so she keeps her bone color." })),
-      h("div", { class: "field" }, h("label", { text: isTrain(m.animal) ? "L line" : "Costume" }),
+      h("div", { class: "field" }, h("label", { text: isTrain(m.animal) ? "L line" : m.animal === "punch" ? "Stuffed friend" : "Costume" }),
         choices("mp-acc", costumesFor(m.animal), m.accessory, (v) => costumeInfo(v).name, (v) => { m.accessory = v; }, own), costumeLine),
       h("div", { class: "field" }, h("label", { text: "Size (compared with a button)" }),
         choices("mp-size", SIZES, m.size, sizeLabel, (v) => { m.size = v; })),
