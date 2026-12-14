@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<!-- Holiday: reindeer antlers on a headband. Anchor (50, 62) = the middle of the band. -->
+<path d="M33 59Q29 47 24 40Q15 36 13 25Q20 26 24 32Q22 21 27 12Q34 19 31 30Q33 35 36 39Q37 29 45 24Q46 35 41 44Q42 52 43 58Z" fill="#b07440"/>
+<path d="M67 59Q71 47 76 40Q85 36 87 25Q80 26 76 32Q78 21 73 12Q66 19 69 30Q67 35 64 39Q63 29 55 24Q54 35 59 44Q58 52 57 58Z" fill="#b07440"/>
+<path d="M24 64Q50 50 76 64L74 69Q50 57 26 69Z" fill="#d6283b"/>
+<circle cx="50" cy="57.5" r="4" fill="#f6c94a"/>
+</g><path d="M27 16Q30 22 29 28M73 16Q70 22 71 28" fill="none" stroke="#d9a272" stroke-width="2" stroke-linecap="round"/></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<!-- Winter: a knit beanie with a pom-pom. Anchor (50, 62) = the middle of the cuff. -->
+<circle cx="50" cy="20" r="8" fill="#f4f1ea"/>
+<path d="M27 56Q27 26 50 26Q73 26 73 56Z" fill="#2f8f6b"/>
+<path d="M28 44Q50 38 72 44" fill="none" stroke="#f4f1ea" stroke-width="4.5"/>
+<path d="M24 54Q50 47 76 54L76 66Q50 59 24 66Z" fill="#f4f1ea"/>
+</g><path d="M31 56v8M38 54v8M45 53v8M52 53v8M59 54v8M66 55v8" stroke="#c9c2b6" stroke-width="1.6" stroke-linecap="round"/></svg>

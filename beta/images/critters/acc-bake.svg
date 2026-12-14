@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<!-- Ellester's baking costume, drawn in Ellester's own 100 x 100 coordinates (not moved or scaled). -->
+<g>
+<!-- Ellester's baking costume: whisk in the right squirrel's paws, oven mitt on the left, a puff of flour. -->
+<g stroke="#3d3a4f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M81 66L88 54" stroke-width="3.4"/>
+<path d="M88 54Q83 46 87 40Q93 38 95 44Q95 51 88 54Z M88 54Q88 46 91 39.5 M88 54Q92 49 94.5 42" fill="none" stroke="#8e96ad" stroke-width="1.8"/>
+<path d="M14 70Q10 76 14 81Q20 85 26 80L28 72Q22 74 18 70Z" fill="#f2b84b"/>
+<path d="M14 75q-4-2-3-6" fill="none"/>
+</g>
+<g fill="#fff" stroke="#c9c2b6" stroke-width=".8"><circle cx="12" cy="88" r="3"/><circle cx="17" cy="91" r="2.2"/><circle cx="8" cy="92" r="1.8"/></g>
+</g>
+</svg>

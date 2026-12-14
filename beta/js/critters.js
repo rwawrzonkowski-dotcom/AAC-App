@@ -13,7 +13,8 @@
 
 // The Chicago critters (Beta 3.31). Dibs the pigeon is the default and also gives adults tips (js/dibs.js).
 // Beta 3.54: Punch the snow monkey, a tribute to Punch (2025-2026), with his stuffed friend.
-export const ANIMALS = ["dibs", "chance", "ivy", "hiram", "monty", "sue", "train", "punch"];
+// Beta 3.55: Ellester, five squirrels in one yellow ball gown.
+export const ANIMALS = ["dibs", "chance", "ivy", "hiram", "monty", "sue", "train", "punch", "ellester"];
 export const CRITTER_INFO = {
   dibs:   { name: "Dibs",   story: "A Chicago pigeon. Dibs on the parking spot!" },
   chance: { name: "Chance", story: "Chance the Snapper, the Humboldt Park alligator." },
@@ -23,7 +24,12 @@ export const CRITTER_INFO = {
   sue:    { name: "Sue",    story: "Sue the T. rex, the Field Museum's famous skeleton." },
   train:  { name: "The L",  story: "Chicago's L train. Doors closing!" },
   punch:  { name: "Punch",  story: "A snow monkey who hugs his stuffed friend. Snow monkeys live at Lincoln Park Zoo too." },
+  ellester: { name: "Ellester", story: "Five squirrels in one dress. They dance, sing and bake!" },
 };
+// Names that are trademarks get a ™ in the picker (Beta 3.52, 3.55).
+export const TM_NAMES = ["dibs", "ellester"];
+export const isEllester = (animal) => animal === "ellester";
+export const ELLESTER_COSTUMES = ["none", "bake"];
 // Punch wears no costume: his choice is which stuffed friend he hugs (the orange ape first, like the real Punch's).
 export const PLUSHES = ["plush-ape", "plush-bear", "plush-bunny", "plush-pigeon"];
 export const isPunch = (animal) => animal === "punch";
@@ -40,7 +46,7 @@ export const LINES = [
 ];
 export const isTrain = (animal) => animal === "train";
 /** The costume choices for a critter: the L lines for the L, the costumes for everyone else. */
-export const costumesFor = (animal) => (isTrain(animal) ? LINES.map((l) => l.id) : isPunch(animal) ? PLUSHES : ACCESSORIES);
+export const costumesFor = (animal) => (isTrain(animal) ? LINES.map((l) => l.id) : isPunch(animal) ? PLUSHES : isEllester(animal) ? ELLESTER_COSTUMES : ACCESSORIES);
 /** A costume's (or L line's) name and its little comment. */
 export const costumeInfo = (id) => { const l = LINES.find((x) => x.id === id); return l ? { name: l.name, line: l.line } : COSTUME_INFO[id] || COSTUME_INFO.none; };
 const lineColor = (id) => (LINES.find((x) => x.id === id) || LINES[0]).value;
@@ -58,7 +64,22 @@ export const COSTUME_INFO = {
   "plush-bear":   { name: "Teddy bear",  line: "A soft teddy bear to hug." },
   "plush-bunny":  { name: "Bunny",       line: "A floppy-eared bunny." },
   "plush-pigeon": { name: "Little Dibs", line: "A plush Dibs. Best friends!" },
+  bake:        { name: "Baking",              line: "Whisk, oven mitt and a puff of flour!" },
 };
+// Extras (Beta 3.55): square glasses and holiday and winter wear, for every critter, worn along with the costume.
+// A hat from Extras is worn instead of a costume hat (caps, horns); mittens are left off when the critter holds something.
+export const EXTRAS = ["none", "glasses", "santa", "antlers", "sweater", "winter"];
+export const EXTRA_INFO = {
+  none:    { name: "None" },
+  glasses: { name: "Square glasses",  line: "Big square glasses. Looking sharp!" },
+  santa:   { name: "Santa hat",       line: "Ho ho ho!" },
+  antlers: { name: "Reindeer antlers", line: "Ready to pull the sleigh." },
+  sweater: { name: "Holiday sweater", line: "Cozy and festive." },
+  winter:  { name: "Beanie and mittens", line: "Bundled up for a Chicago winter." },
+};
+/** The extras a critter can wear: the L (no face, no body) only wears a hat or antlers on its roof. */
+export const extrasFor = (animal) => (isTrain(animal) ? ["none", "santa", "antlers"] : EXTRAS);
+const HEAD_EXTRA = { santa: "santa", antlers: "antlers", winter: "beanie" };
 // Old choices (before Beta 3.31) -> the new critter or costume.
 const OLD_ANIMAL = { puppy: "hiram", owl: "monty", frog: "chance", kitten: "dibs", bunny: "dibs" };
 const OLD_ACCESSORY = { hat: "cap-blue", bow: "scarf", glasses: "none" };
@@ -95,7 +116,7 @@ export const MODEL_STEP_MS = { slow: 1400, medium: 950, fast: 600 };
 
 export const DEFAULT_MODEL = {
   style: "ring", ringOpacity: 100, critterOpacity: 100,
-  animal: "dibs", color: NATURAL, accessory: "none", size: "medium", arrival: "hop",
+  animal: "dibs", color: NATURAL, accessory: "none", extra: "none", size: "medium", arrival: "hop",
   speed: "medium",            // Beta 3.15: how fast "Model a sentence" moves (slow / medium / fast)
 };
 
@@ -111,6 +132,32 @@ const ANCHORS = {
   hiram:  { hat: [50, 21, 0.66, -5],  scarf: [50, 63, 0.6, 0],   hand: [80, 76, 0.34, -20] },
   monty:  { hat: [47, 26, 0.48, -8],  scarf: [48, 56, 0.5, 0],   hand: [74, 70, 0.3, -20] },
   sue:    { hat: [37, 10, 0.5, -10],  scarf: [54, 47, 0.34, 28], hand: [29, 63, 0.28, -20] },
+  // Beta 3.55: hat spots for the Extras on Punch, Ellester and the L (they wear no costume hats).
+  punch:    { hat: [50, 14, 0.62, -5] },
+  ellester: { hat: [50, 15, 0.5, -6] },
+  train:    { hat: [50, 15, 0.6, -4] },
+};
+// Square glasses (Beta 3.55): the middle of each lens and half a lens's width. Ivy, Monty and Sue face sideways: one lens and an arm.
+const GLASSES = {
+  dibs: [[[39.6, 30.7], [60.4, 30.7]], 8.2], chance: [[[40, 23], [60, 23]], 7.4], ivy: [[[37.6, 18]], 4.6],
+  hiram: [[[38, 38], [62, 38]], 7], monty: [[[41, 37]], 5.4], sue: [[[40, 23]], 6.6],
+  punch: [[[42, 36], [58, 36]], 6.8], ellester: [[[41.9, 24.4], [58.1, 24.4]], 6.3],
+};
+// Holiday sweater (Beta 3.55): the sweater's outline on each critter's body, and the height of its snowflake band.
+const SWEATER = {
+  dibs:     ["M30 57Q50 67 70 57Q76 71 70 85Q50 93 30 85Q24 71 30 57Z", 74],
+  chance:   ["M28 58Q48 50 68 58Q74 73 67 88Q48 95 29 88Q22 73 28 58Z", 74],
+  ivy:      ["M24 62Q38 54 52 59L54 88Q38 93 27 85Q19 74 24 62Z", 74],
+  hiram:    ["M27 62Q50 53 73 62Q77 77 71 89Q50 95 29 89Q23 77 27 62Z", 76],
+  monty:    ["M22 58Q36 50 50 54L53 86Q36 92 25 84Q17 72 22 58Z", 70],
+  sue:      ["M37 54Q49 47 61 54Q65 64 58 74Q48 79 40 74Q33 64 37 54Z", 64],
+  punch:    ["M26 60Q50 50 74 60Q78 76 72 89Q50 95 28 89Q22 76 26 60Z", 74],
+  ellester: ["M39 42Q50 47 61 42Q63 51 62 58L50 64L38 58Q37 51 39 42Z", 52],
+};
+// Mittens (Beta 3.55): where each mitten goes (x, y, tilt). Ellester's sleeves are squirrels, so she keeps her paws bare.
+const MITTENS = {
+  dibs: [[20, 76, 20], [80, 76, -20]], chance: [[23, 74, 20], [77, 74, -20]], ivy: [[76, 72, -20]], hiram: [[20, 76, 20], [80, 76, -20]],
+  monty: [[74, 70, -20]], sue: [[29, 63, -20]], punch: [[36.5, 83.5, 10], [63.5, 83.5, -10]],
 };
 // [slot, anchor x, anchor y] in each costume drawing; the stick is long, so it is drawn bigger.
 const SLOT = { horns: ["hat", 50, 62], "cap-blue": ["hat", 50, 62], "cap-black": ["hat", 50, 62], football: ["hand", 30, 52], stick: ["hand", 62, 20], scarf: ["scarf", 50, 50] };
@@ -140,8 +187,10 @@ const opacity = (v, fallback) => {
 export function cleanModel(raw) {
   const m = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
   const out = cleanFields(m);
+  out.extra = pick(m.extra, extrasFor(out.animal), "none");
   out.accessory = isTrain(out.animal) ? pick(m.accessory, costumesFor("train"), LINES[0].id)
     : isPunch(out.animal) ? pick(m.accessory, PLUSHES, PLUSHES[0])
+    : isEllester(out.animal) ? pick(m.accessory, ELLESTER_COSTUMES, "none")
     : pick(OLD_ACCESSORY[m.accessory] ?? m.accessory, ACCESSORIES, DEFAULT_MODEL.accessory);
   return out;
 }
@@ -182,16 +231,19 @@ const inner = (svg) => (/<svg[^>]*>([\s\S]*)<\/svg>/.exec(svg) || [])[1] || "";
 
 // Start loading all the drawings now, so a critter can appear instantly later.
 export function preloadCritterArt() {
-  return Promise.all([...ANIMALS, ...[...ACCESSORIES, ...PLUSHES].filter((a) => a !== "none").map((a) => "acc-" + a)].map((n) => loadSvg(n))).catch(() => {});
+  return Promise.all([...ANIMALS, ...[...ACCESSORIES, ...PLUSHES, "bake", ...Object.values(HEAD_EXTRA)].filter((a) => a !== "none").map((a) => "acc-" + a)].map((n) => loadSvg(n))).catch(() => {});
 }
 
 // The finished SVG text for one animal with an optional accessory.
 /** The L line color for a line id (for previews that build their own picture). */
 export const lineColorOf = lineColor;
-export async function critterSvg(animal, accessory) {
+export async function critterSvg(animal, accessory, extra = "none") {
   animal = pick(animal, ANIMALS, DEFAULT_MODEL.animal);
+  extra = pick(extra, extrasFor(animal), "none");
   let acc = "";
-  if (accessory && SLOT[accessory] && !isTrain(animal)) {
+  const headExtra = HEAD_EXTRA[extra];
+  // A hat from Extras replaces a costume hat; a costume hat stays otherwise.
+  if (accessory && SLOT[accessory] && !isTrain(animal) && ANCHORS[animal][SLOT[accessory][0]] && !(headExtra && SLOT[accessory][0] === "hat")) {
     const [slot, x0, y0] = SLOT[accessory];
     let [x, y, s, r] = ANCHORS[animal][slot];
     s *= SIZE[accessory] || 1;
@@ -213,8 +265,55 @@ export async function critterSvg(animal, accessory) {
       inner(await loadSvg("acc-" + plush)).replace(/stroke-width="([\d.]+)"/g, (m, w) => `stroke-width="${(0.8 * OUTLINE * Number(w) / 3 / s).toFixed(2)}"`) +
       `</g>` + PUNCH_ARMS;
   }
+  if (isEllester(animal) && accessory === "bake") acc = inner(await loadSvg("acc-bake"));
+  // Extras (Beta 3.55): the sweater goes on the body (under everything else), then glasses, a hat and mittens on top.
+  const under = extra === "sweater" && SWEATER[animal] ? sweaterSvg(SWEATER[animal]) : "";
+  let over = "";
+  if (extra === "glasses" && GLASSES[animal]) over += glassesSvg(...GLASSES[animal]);
+  if (headExtra) {
+    const [x, y, s, r] = ANCHORS[animal].hat;
+    const art = inner(await loadSvg("acc-" + headExtra))
+      .replace(/stroke="#3d3a4f" stroke-width="([\d.]+)"/g, (m, w) => `stroke="#3d3a4f" stroke-width="${(OUTLINE * Number(w) / 3 / s).toFixed(2)}"`);
+    over += `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s}) translate(-50 -62)">${art}</g>`;
+  }
+  const holding = SLOT[accessory] && SLOT[accessory][0] === "hand";
+  if (extra === "winter" && MITTENS[animal] && !holding) over += MITTENS[animal].map(([x, y, r]) => mittenSvg(x, y, r)).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${CRITTER_VIEWBOX}" aria-hidden="true">` +
-         inner(await loadSvg(animal)) + acc + `</svg>`;
+         inner(await loadSvg(animal)) + under + acc + over + `</svg>`;
+}
+
+// ---------- Extras drawn from shapes (Beta 3.55) ----------
+const INK = 'stroke="#3d3a4f" stroke-linejoin="round" stroke-linecap="round"';
+let sweaterCount = 0;   // each sweater on the page needs its own clip id
+function sweaterSvg([d, band]) {
+  const id = "voice-sweater-" + (++sweaterCount);
+  let zig = `M-10 ${band}`;
+  for (let x = -10; x <= 110; x += 4) zig += ` L${x + 2} ${band - 2.4} L${x + 4} ${band}`;
+  let dots = "";
+  for (let x = -8; x <= 108; x += 7) dots += `<circle cx="${x}" cy="${band - 7}" r="1.1"/><circle cx="${x + 3.5}" cy="${band + 7}" r="1.1"/>`;
+  return `<clipPath id="${id}"><path d="${d}"/></clipPath>` +
+    `<path d="${d}" fill="#c8323c"/>` +
+    `<g clip-path="url(#${id})"><path d="${zig}" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>` +
+    `<path d="M-10 ${band + 3.6}H110M-10 ${band - 5.8}H110" stroke="#2f8f6b" stroke-width="1.4"/><g fill="#ffffff">${dots}</g></g>` +
+    `<path d="${d}" fill="none" ${INK} stroke-width="2.6"/>`;
+}
+function glassesSvg(lenses, h) {
+  const r = h * 0.28, rect = (cx, cy, stroke, w, fill) =>
+    `<rect x="${cx - h}" y="${cy - h}" width="${2 * h}" height="${2 * h}" rx="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${w}"/>`;
+  let out = "";
+  for (const [cx, cy] of lenses) out += rect(cx, cy, "#7a5a52", 2.4, "rgba(255,255,255,.14)") + rect(cx, cy, "#f3c9b3", 1.1, "none");
+  const [a, b] = lenses;
+  const link = b
+    ? `M${a[0] + h} ${a[1] - h * 0.45}Q${(a[0] + b[0]) / 2} ${a[1] - h * 0.8} ${b[0] - h} ${b[1] - h * 0.45}`
+    : `M${a[0] + h} ${a[1] - h * 0.45}L${a[0] + h + 7} ${a[1] - h * 0.2}`;   // one lens (critter facing sideways): the arm going back
+  out += `<path d="${link}" fill="none" stroke="#7a5a52" stroke-width="2.2" stroke-linecap="round"/><path d="${link}" fill="none" stroke="#f3c9b3" stroke-width="0.9" stroke-linecap="round"/>`;
+  for (const [cx, cy] of lenses) out += `<path d="M${cx - h * 0.6} ${cy - h * 0.55}l${h * 0.45} -${h * 0.14}" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity=".9"/>`;
+  return out;
+}
+function mittenSvg(x, y, r) {
+  return `<g transform="translate(${x} ${y}) rotate(${r})">` +
+    `<path d="M-4.6 3Q-6.4 -3 -3 -6.6Q1.4 -8.6 3.4 -4.2L5.2 -6Q8.4 -5 6.6 -0.6Q6.4 2.6 4.6 3Z" fill="#d6283b" ${INK} stroke-width="2.2"/>` +
+    `<rect x="-5.2" y="2.4" width="10.4" height="3.8" rx="1.4" fill="#ffffff" ${INK} stroke-width="2"/></g>`;
 }
 
 // Build one critter as an element, `px` pixels wide and high.
@@ -239,7 +338,7 @@ export async function buildCritter(m, customUrl, px) {
     art.className = "critter-art";
     if (m.color !== NATURAL && recolorable(m.animal)) { art.classList.add("recolor"); el.style.setProperty("--body", m.color); }
     if (isTrain(m.animal)) el.style.setProperty("--line", lineColor(m.accessory));
-    art.innerHTML = await critterSvg(m.animal, m.accessory);   // our own files, not user text
+    art.innerHTML = await critterSvg(m.animal, m.accessory, m.extra);   // our own files, not user text
     el.append(art);
   }
   return el;

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<!-- Holiday: a Santa hat. Anchor (50, 62) = the middle of the white brim. -->
+<path d="M29 58Q30 30 52 24Q72 20 84 40Q88 48 86 54Q80 42 70 38Q74 48 71 58Z" fill="#d6283b"/>
+<circle cx="86" cy="56" r="7" fill="#ffffff"/>
+<path d="M25 56Q50 48 75 56Q78 62 75 67Q50 59 25 67Q22 62 25 56Z" fill="#ffffff"/>
+</g><path d="M40 34Q46 28 54 27" fill="none" stroke="#f26a78" stroke-width="2.4" stroke-linecap="round"/></svg>
