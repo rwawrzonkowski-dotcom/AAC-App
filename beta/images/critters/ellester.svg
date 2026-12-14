@@ -12,9 +12,10 @@
 <path d="M12 82q5 4 10 1q5 4 10 1M68 84q5 3 10-1q5 3 10-1" fill="none" stroke="#c99318" stroke-width="2"/>
 <path fill="#f5c542" d="M40 42Q45 45 50 42Q55 45 60 42Q62 51 61 57L50 63L39 57Q38 51 40 42Z"/>
 <path class="body" fill="#c7773d" d="M33 49Q22 53 20 62L26 64Q28 57 36 54Z"/><path class="body" fill="#c7773d" d="M67 49Q78 53 80 62L74 64Q72 57 64 54Z"/>
-<path fill="#f5c542" d="M41 43Q30 39 28 47Q28 54 36 54Q40 50 41 43Z"/><path fill="#f5c542" d="M59 43Q70 39 72 47Q72 54 64 54Q60 50 59 43Z"/><path d="M32 46q2 4 5 4M68 46q-2 4-5 4" fill="none" stroke="#c99318" stroke-width="1.6"/>
+<path fill="#f5c542" d="M41 43Q30 39 28 47Q28 54 36 54Q40 50 41 43Z"/><path fill="#f5c542" d="M59 43Q70 39 72 47Q72 54 64 54Q60 50 59 43Z"/><path d="M32 46q2 4 5 4" fill="none" stroke="#c99318" stroke-width="1.6"/><path d="M68 46q-2 4-5 4" fill="none" stroke="#c99318" stroke-width="1.6"/>
 <circle class="body" fill="#c7773d" cx="22" cy="67" r="6"/><circle class="body" fill="#c7773d" cx="78" cy="67" r="6"/>
-<path class="body" fill="#c7773d" d="M17 63l-2-5 5 2M27 63l2-5-5 2M73 63l-2-5 5 2M83 63l2-5-5 2"/>
+<path class="body" fill="#c7773d" d="M17 63l-2-5 5 2M27 63l2-5-5 2"/>
+<path class="body" fill="#c7773d" d="M73 63l-2-5 5 2M83 63l2-5-5 2"/>
 <path class="body" fill="#c7773d" d="M43 90l-2-7 6 3M57 90l2-7-6 3"/>
 <circle class="body" fill="#c7773d" cx="50" cy="93" r="7.5"/>
 <ellipse fill="#f3dcc0" cx="50" cy="96" rx="4" ry="2.6"/>
