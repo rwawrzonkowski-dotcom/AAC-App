@@ -8,7 +8,7 @@ import { h } from "./ui.js";
 import { getCurrent, saveProfile, getPhotoUrl, setPhoto, removePhoto } from "./profiles.js";
 import { downscaleImage } from "./editor.js";
 import {
-  ANIMALS, COLORS, ACCESSORIES, CRITTER_INFO, COSTUME_INFO, NATURAL, recolorable, costumesFor, costumeInfo, isTrain, lineColorOf, LINES, SIZES, ARRIVALS, SIZE_PCT, MODEL_SPEEDS, buildCritter, critterSvg, critterTop,
+  ANIMALS, COLORS, ACCESSORIES, CRITTER_INFO, COSTUME_INFO, NATURAL, recolorable, costumesFor, costumeInfo, isTrain, lineColorOf, LINES, SIZES, ARRIVALS, SIZE_PCT, MODEL_SPEEDS, buildCritter, critterSvg, critterTop, extrasFor, EXTRA_INFO, TM_NAMES,
 } from "./critters.js";
 import { usesRing } from "./modelprompt.js";
 
@@ -86,9 +86,10 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
         // The L's choices are its lines; switching to or from it starts that list fresh.
         // Punch's choices are stuffed friends (Beta 3.54): a costume that does not fit the new critter starts fresh.
         if (!costumesFor(a).includes(m.accessory)) m.accessory = costumesFor(a)[0];
+        if (!extrasFor(a).includes(m.extra || "none")) m.extra = "none";   // Beta 3.55: the L wears only hats
         m.animal = a; persist(); refresh();
       },
-    }, thumb, h("span", { class: "animal-name", text: a === "dibs" ? info.name + "\u2122" : info.name }), h("span", { class: "animal-story", text: info.story }));
+    }, thumb, h("span", { class: "animal-name", text: TM_NAMES.includes(a) ? info.name + "\u2122" : info.name }), h("span", { class: "animal-story", text: info.story }));
   });
 
   const canColor = !own && recolorable(m.animal);
@@ -99,6 +100,9 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
     onclick: () => { m.color = c.value; persist(); refresh(); },
   }));
   const costumeLine = m.accessory !== "none" && !own ? h("p", { class: "mp-costume-line", id: "mp-costume-line", text: costumeInfo(m.accessory).line }) : null;
+  // Beta 3.55: Extras (square glasses, holiday and winter wear) are worn along with the costume.
+  const extra = m.extra || "none";
+  const extraLine = extra !== "none" && !own ? h("p", { class: "mp-costume-line", id: "mp-extra-line", text: EXTRA_INFO[extra].line }) : null;
 
   const fileIn = h("input", { type: "file", accept: "image/*", id: "mp-photo", class: "file-hidden",
     onchange: async () => {
@@ -140,6 +144,9 @@ export function modelSection({ refresh, closeMenu, onPreviewPrompt }) {
         recolorable(m.animal) ? null : h("p", { class: "muted", text: isTrain(m.animal) ? "The L takes its color from the line you pick below." : "Sue is a skeleton, so she keeps her bone color." })),
       h("div", { class: "field" }, h("label", { text: isTrain(m.animal) ? "L line" : m.animal === "punch" ? "Stuffed friend" : "Costume" }),
         choices("mp-acc", costumesFor(m.animal), m.accessory, (v) => costumeInfo(v).name, (v) => { m.accessory = v; }, own), costumeLine),
+      h("div", { class: "field" }, h("label", { text: "Extras" }),
+        choices("mp-extra", extrasFor(m.animal), extra, (v) => EXTRA_INFO[v].name, (v) => { m.extra = v; }, own), extraLine,
+        h("p", { class: "muted", text: "A hat from Extras is worn instead of a costume hat." })),
       h("div", { class: "field" }, h("label", { text: "Size (compared with a button)" }),
         choices("mp-size", SIZES, m.size, sizeLabel, (v) => { m.size = v; })),
       h("div", { class: "field" }, h("label", { text: "How it arrives" }),

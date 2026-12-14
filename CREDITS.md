@@ -2,7 +2,7 @@
 
 © 2026 Richard Wawrzonkowski. All rights reserved. See LICENSE.
 
-V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski.
+V.O.I.C.E.™, Variable Output for Individualized Communication and Expression™, Find your V.O.I.C.E.!™, VOICE Pro™, Dibs™, Ellester™ and the V.O.I.C.E. logos™ are trademarks of Richard Wawrzonkowski.
 
 Pictures, fonts and software from others are used under their own licenses, listed below. The V.O.I.C.E. name, logo and app icon and the model critters are © Richard Wawrzonkowski, all rights reserved.
 
@@ -16,7 +16,7 @@ Every button shows an open symbol. No ARASAAC, PCS, SymbolStix, LAMP or Apple em
 
 - **Mulberry Symbols** - © 2018-2026 Steve Lee. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source: https://mulberrysymbols.org. Files in `images/symbols/` are unmodified copies, renamed to the word they show.
 - **OpenMoji** - All emojis designed by OpenMoji, the open-source emoji and icon project. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source: https://openmoji.org. Color SVGs from the `openmoji` npm package, unmodified, renamed to the word they show.
-- **Pictures drawn for V.O.I.C.E.** - © 2026 Richard Wawrzonkowski. All rights reserved. This covers the V.O.I.C.E. logo and app icon, the model critters (the Chicago critters Dibs, Chance, Ivy, Hiram, Monty, Sue and the L, and Punch the snow monkey) with their costumes, L line colors and stuffed friends, and the few button pictures drawn for the app. They are not covered by CC BY-SA. Copies released before November 27, 2026 were shared under CC BY-SA 4.0, and that license still applies to those copies. Listed as "This project" in the tables below; the app icon masters are `tools/icon/voice-icon.svg` (logo pack, Nov 27, 2026); the critters are in `images/critters/`.
+- **Pictures drawn for V.O.I.C.E.** - © 2026 Richard Wawrzonkowski. All rights reserved. This covers the V.O.I.C.E. logo and app icon, the model critters (the Chicago critters Dibs, Chance, Ivy, Hiram, Monty, Sue and the L, Punch the snow monkey and Ellester) with their costumes, extras (square glasses, holiday and winter wear), L line colors and stuffed friends, and the few button pictures drawn for the app. They are not covered by CC BY-SA. Copies released before November 27, 2026 were shared under CC BY-SA 4.0, and that license still applies to those copies. Listed as "This project" in the tables below; the app icon masters are `tools/icon/voice-icon.svg` (logo pack, Nov 27, 2026); the critters are in `images/critters/`.
 
 ## Fonts
 

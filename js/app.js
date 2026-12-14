@@ -1349,7 +1349,7 @@ async function paintRotateCritter() {
     let cur = null;
     try { cur = getCurrent(); } catch (e) { /* no learner yet (first setup): Dibs */ }
     const m = cleanModel(cur && cur.model);
-    const svg = await critterSvg(m.animal, m.accessory);
+    const svg = await critterSvg(m.animal, m.accessory, m.extra);
     const g = document.getElementById("rotate-critter");
     if (!g) return;
     g.innerHTML = svg;

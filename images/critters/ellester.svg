@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -16 116 116">
+<!-- Ellester (Beta 3.55): five squirrels in one yellow ball gown. They dance, sing and bake. class="body" parts = fur. -->
+<g stroke="#3d3a4f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path class="body" fill="#c7773d" d="M64 66Q90 70 96 46Q101 22 86 9Q72 -2 63 7Q58 13 64 17Q68 12 75 13Q84 16 86 28Q87 42 76 50Q69 55 63 56Z"/>
+<path d="M76 22q6 8 2 20M70 9q8-2 12 6" fill="none" stroke="#9a5427" stroke-width="1.8"/>
+<ellipse class="body" fill="#c7773d" cx="34" cy="94" rx="7" ry="3.6"/><ellipse class="body" fill="#c7773d" cx="66" cy="94" rx="7" ry="3.6"/>
+<path fill="#f5c542" d="M38 57Q50 61 62 57Q80 66 91 85Q50 92 9 85Q20 66 38 57Z"/>
+<path fill="#fcecb0" d="M45.5 61Q41 74 39.5 88Q50 90 60.5 88Q59 74 54.5 61Z"/>
+<circle class="body" fill="#c7773d" cx="50" cy="77" r="5.5"/>
+<path class="body" fill="#c7773d" d="M45.5 74l-1-5 4 3M54.5 74l1-5-4 3"/>
+<path d="M44 62Q38 75 34 87M56 62Q62 75 66 87M37 63Q27 73 21 84M63 63Q73 73 79 84" fill="none" stroke="#c99318" stroke-width="2"/>
+<path d="M12 82q5 4 10 1q5 4 10 1M68 84q5 3 10-1q5 3 10-1" fill="none" stroke="#c99318" stroke-width="2"/>
+<path fill="#f5c542" d="M40 42Q45 45 50 42Q55 45 60 42Q62 51 61 57L50 63L39 57Q38 51 40 42Z"/>
+<path class="body" fill="#c7773d" d="M33 49Q22 53 20 62L26 64Q28 57 36 54Z"/><path class="body" fill="#c7773d" d="M67 49Q78 53 80 62L74 64Q72 57 64 54Z"/>
+<path fill="#f5c542" d="M41 43Q30 39 28 47Q28 54 36 54Q40 50 41 43Z"/><path fill="#f5c542" d="M59 43Q70 39 72 47Q72 54 64 54Q60 50 59 43Z"/><path d="M32 46q2 4 5 4M68 46q-2 4-5 4" fill="none" stroke="#c99318" stroke-width="1.6"/>
+<circle class="body" fill="#c7773d" cx="22" cy="67" r="6"/><circle class="body" fill="#c7773d" cx="78" cy="67" r="6"/>
+<path class="body" fill="#c7773d" d="M17 63l-2-5 5 2M27 63l2-5-5 2M73 63l-2-5 5 2M83 63l2-5-5 2"/>
+<path class="body" fill="#c7773d" d="M43 90l-2-7 6 3M57 90l2-7-6 3"/>
+<circle class="body" fill="#c7773d" cx="50" cy="93" r="7.5"/>
+<ellipse fill="#f3dcc0" cx="50" cy="96" rx="4" ry="2.6"/>
+<path class="body" fill="#c7773d" d="M38 18L35 4L44 13Z M62 18L65 4L56 13Z"/>
+<circle class="body" fill="#c7773d" cx="50" cy="27" r="15"/>
+<ellipse fill="#f3dcc0" cx="50" cy="32.5" rx="8.5" ry="6.5"/>
+<path fill="#f5c542" d="M60 12l9-5v9zM60 12l-6-7-1 9z" stroke-width="2"/>
+<path d="M47 36q3 2 6 0" fill="none" stroke-width="2"/>
+</g>
+<rect x="48.6" y="35" width="2.8" height="3" rx=".6" fill="#fff" stroke="#3d3a4f" stroke-width="1"/>
+<circle cx="44" cy="25" r="4.4" fill="#5b3a22"/><circle cx="56" cy="25" r="4.4" fill="#5b3a22"/><circle cx="43" cy="23.8" r="1.3" fill="#fff"/><circle cx="55" cy="23.8" r="1.3" fill="#fff"/>
+<ellipse cx="50" cy="31" rx="2.4" ry="1.7" fill="#3d3a4f"/>
+<g fill="#3d3a4f"><circle cx="20" cy="67" r="1.4"/><circle cx="24" cy="67" r="1.4"/><circle cx="76" cy="67" r="1.4"/><circle cx="80" cy="67" r="1.4"/><circle cx="48" cy="76.5" r="1.3"/><circle cx="52" cy="76.5" r="1.3"/><circle cx="47" cy="92" r="1.6"/><circle cx="53" cy="92" r="1.6"/><circle cx="50" cy="95.2" r="1"/></g>
+</svg>
